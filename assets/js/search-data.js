@@ -4,54 +4,40 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
-          title: "publications",
+  },{id: "nav-projects",
+          title: "Projects",
+          description: "Research that connects machine learning with Earth system science, from hybrid models of the carbon and water cycles to foundation models for mapping environmental hazards.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
           description: "Peer-reviewed journal articles and conference contributions, newest first.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "Research at the intersection of machine learning, Earth system modelling, environmental science and geospatial analysis. Click a card for the question, methods, data and outputs.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
-          },
         },{id: "nav-cv",
-          title: "cv",
-          description: "The PDF icon on the right downloads the full CV.",
+          title: "CV",
+          description: "A short version of my curriculum vitae. The PDF has the same content in a printable format.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-teaching",
-          title: "teaching",
-          description: "Teaching and student supervision.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/teaching/";
-          },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Open-source code accompanying my research on deep learning for soil erosion and flood segmentation.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
         },{id: "news-presented-automated-high-resolution-detection-of-soil-erosion-and-deposition-features-with-a-fine-tuned-sam-at-egu-general-assembly-2025-in-vienna-abstract",
           title: 'Presented automated high-resolution detection of soil erosion and deposition features with a fine-tuned...',
           description: "",
-          section: "News",},{id: "news-page-facing-up-erosion-sam-a-fine-tuned-segment-anything-model-for-semantic-segmentation-of-soil-erosion-by-water-is-published-in-catena-paper-code",
-          title: ':page_facing_up: Erosion-SAM, a fine-tuned Segment Anything Model for semantic segmentation of soil erosion...',
+          section: "News",},{id: "news-erosion-sam-a-fine-tuned-segment-anything-model-for-semantic-segmentation-of-soil-erosion-by-water-is-published-in-catena-paper-code",
+          title: 'Erosion-SAM, a fine-tuned Segment Anything Model for semantic segmentation of soil erosion by...',
           description: "",
-          section: "News",},{id: "news-page-facing-up-our-comparison-of-uav-hyperspectral-and-satellite-multispectral-data-for-soil-moisture-estimation-is-published-in-water-paper",
-          title: ':page_facing_up: Our comparison of UAV hyperspectral and satellite multispectral data for soil moisture...',
+          section: "News",},{id: "news-our-comparison-of-uav-hyperspectral-and-satellite-multispectral-data-for-soil-moisture-estimation-is-published-in-water-paper",
+          title: 'Our comparison of UAV hyperspectral and satellite multispectral data for soil moisture estimation...',
           description: "",
           section: "News",},{id: "news-attended-deeplearn-2025-the-12th-international-school-on-deep-learning-in-portugal",
           title: 'Attended DeepLearn 2025, the 12th International School on Deep Learning, in Portugal.',
@@ -62,64 +48,49 @@ ninja.data = [{
           section: "News",},{id: "news-attended-the-ellis-summer-school-ai-for-earth-and-climate-sciences-in-jena-germany",
           title: 'Attended the ELLIS Summer School: AI for Earth and Climate Sciences in Jena,...',
           description: "",
-          section: "News",},{id: "news-ocean-rapid-flood-mapping-from-aerial-imagery-with-a-fine-tuned-segment-anything-model-and-a-resnet-backboned-u-net-is-published-in-hydrology-and-earth-system-sciences-paper-code",
-          title: ':ocean: Rapid flood mapping from aerial imagery with a fine-tuned Segment Anything Model...',
+          section: "News",},{id: "news-rapid-flood-mapping-from-aerial-imagery-with-a-fine-tuned-segment-anything-model-and-a-resnet-backboned-u-net-is-published-in-hydrology-and-earth-system-sciences-paper-code",
+          title: 'Rapid flood mapping from aerial imagery with a fine-tuned Segment Anything Model and...',
           description: "",
-          section: "News",},{id: "news-page-facing-up-new-co-authored-paper-in-catena-soil-ph-and-latitude-as-major-predictors-of-c-n-p-stoichiometry-in-germany-paper",
-          title: ':page_facing_up: New co-authored paper in CATENA: soil pH and latitude as major predictors...',
+          section: "News",},{id: "news-new-co-authored-paper-in-catena-soil-ph-and-latitude-as-major-predictors-of-c-n-p-stoichiometry-in-germany-paper",
+          title: 'New co-authored paper in CATENA: soil pH and latitude as major predictors of...',
           description: "",
-          section: "News",},{id: "news-page-facing-up-our-glue-based-assessment-of-watem-sedem-for-simulating-soil-erosion-transport-and-deposition-is-published-in-soil-paper",
-          title: ':page_facing_up: Our GLUE-based assessment of WaTEM/SEDEM for simulating soil erosion, transport and deposition...',
+          section: "News",},{id: "news-our-glue-based-assessment-of-watem-sedem-for-simulating-soil-erosion-transport-and-deposition-is-published-in-soil-paper",
+          title: 'Our GLUE-based assessment of WaTEM/SEDEM for simulating soil erosion, transport and deposition is...',
           description: "",
           section: "News",},{id: "news-presented-long-term-trends-in-rainfall-erosivity-derived-from-a-deep-learning-reconstruction-framework-at-egu-general-assembly-2026-in-vienna-abstract",
           title: 'Presented Long-term trends in rainfall erosivity derived from a deep learning reconstruction framework...',
           description: "",
-          section: "News",},{id: "news-mortar-board-i-successfully-defended-my-phd-at-the-university-of-tübingen-my-thesis-is-titled-a-unified-framework-for-advancing-soil-erosion-and-flood-assessment-through-deep-learning-and-process-based-modeling",
-          title: ':mortar_board: I successfully defended my PhD at the University of Tübingen. My thesis...',
+          section: "News",},{id: "news-i-successfully-defended-my-phd-at-the-university-of-tübingen-my-thesis-is-titled-a-unified-framework-for-advancing-soil-erosion-and-flood-assessment-through-deep-learning-and-process-based-modeling",
+          title: 'I successfully defended my PhD at the University of Tübingen. My thesis is...',
           description: "",
-          section: "News",},{id: "news-rocket-i-am-now-a-postdoctoral-researcher-in-the-distributed-intelligence-autonomous-learning-group-of-prof-georg-martius-at-the-university-of-tübingen-within-the-eu-project-ai4pex-i-work-on-differentiable-hybrid-modelling-of-terrestrial-carbon-and-water-dynamics",
-          title: ':rocket: I am now a Postdoctoral Researcher in the Distributed Intelligence / Autonomous...',
+          section: "News",},{id: "news-i-am-now-a-postdoctoral-researcher-in-the-distributed-intelligence-autonomous-learning-group-of-prof-georg-martius-at-the-university-of-tübingen-within-the-eu-project-ai4pex-i-work-on-differentiable-hybrid-modelling-of-terrestrial-carbon-and-water-dynamics",
+          title: 'I am now a Postdoctoral Researcher in the Distributed Intelligence / Autonomous Learning...',
           description: "",
-          section: "News",},{id: "projects-differentiable-hybrid-modelling-and-scientific-machine-learning-for-earth-system-processes",
+          section: "News",},{id: "projects-foundation-models-for-mapping-soil-erosion-and-floods",
+          title: 'Foundation Models for Mapping Soil Erosion and Floods',
+          description: "Adapting the Segment Anything Model, a general-purpose vision foundation model, so that it maps erosion features and flooded areas in aerial imagery from only a few hundred labelled examples.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/foundation-models/";
+            },},{id: "projects-geospatial-machine-learning-for-land-and-water-resources",
+          title: 'Geospatial Machine Learning for Land and Water Resources',
+          description: "Collaborative studies that turn field samples, satellite imagery and climate records into maps and decisions about soils, crops, wildfire and water supply.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/geospatial-ml/";
+            },},{id: "projects-differentiable-hybrid-modelling-and-scientific-machine-learning-for-earth-system-processes",
           title: 'Differentiable Hybrid Modelling and Scientific Machine Learning for Earth System Processes',
-          description: "Integrating process-based Earth system models with machine learning to better represent terrestrial carbon and water dynamics.",
+          description: "Integrating process-based Earth system models with machine learning, so that models of the terrestrial carbon and water cycles can learn from observations while staying physically consistent and interpretable.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/0_hybrid_modelling/";
-            },},{id: "projects-erosion-sam",
-          title: 'Erosion-SAM',
-          description: "Fine-tuning the Segment Anything Model to map soil erosion and deposition from aerial imagery.",
+              window.location.href = "/projects/hybrid-modelling/";
+            },},{id: "projects-soil-erosion-modelling-across-scales",
+          title: 'Soil Erosion Modelling Across Scales',
+          description: "Testing how far a process-based erosion model can be trusted, from small monitored watersheds to whole catchments, and adding deep learning where the process model falls short.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-soil-erosion-modelling",
-          title: 'Soil Erosion Modelling',
-          description: "Testing process-based erosion models across scales and coupling them with deep learning.",
+              window.location.href = "/projects/soil-erosion/";
+            },},{id: "projects-soil-moisture-from-drone-to-satellite",
+          title: 'Soil Moisture from Drone to Satellite',
+          description: "Field campaigns with a drone-borne spectrometer, synchronised with satellite overpasses, to measure how much fine-scale sensing and machine learning improve soil moisture mapping.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-rainfall-erosivity-reconstruction",
-          title: 'Rainfall Erosivity Reconstruction',
-          description: "Deep learning to reconstruct historical rainfall erosivity across Germany at 1 km resolution, back to 1930.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-rapid-flood-mapping",
-          title: 'Rapid Flood Mapping',
-          description: "Fine-tuned SAM versus ResNet-backboned U-Nets for segmenting flooded areas in aerial imagery.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-soil-moisture-from-uavs-amp-satellites",
-          title: 'Soil Moisture from UAVs &amp;amp; Satellites',
-          description: "UAV hyperspectral, UAV RGB and Sentinel-2/Landsat data with machine learning for high-resolution soil moisture.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-land-soil-amp-hazard-mapping",
-          title: 'Land, Soil &amp;amp; Hazard Mapping',
-          description: "Machine learning and digital soil mapping for land suitability, soil properties and forest-fire susceptibility.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-water-resources-amp-rainwater-harvesting",
-          title: 'Water Resources &amp;amp; Rainwater Harvesting',
-          description: "Drone surveys, simulation and optimisation for water supply in water-scarce regions, plus satellite precipitation evaluation.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
+              window.location.href = "/projects/soil-moisture/";
             },},{
         id: 'social-email',
         title: 'email',
