@@ -1,74 +1,36 @@
 ---
 layout: page
-title: Rainfall Erosivity
-description: Long-term analysis and prediction
+title: Rainfall Erosivity Reconstruction
+description: Deep learning to reconstruct a century of rainfall erosivity across Germany at 1 km resolution.
 img: assets/img/rainfall-erosivity.png
-importance: 3
-category: work
-related_publications: false
+importance: 4
+category: Earth system & soil erosion modelling
+related_publications: true
 ---
 
-<style>
-  p {
-    text-align: justify;
-    text-justify: inter-word;
-  }
-</style>
+<div class="project-facts">
+  <span class="label">Period</span><span>2025 &ndash; present &middot; <span class="status-badge">Manuscript in preparation</span></span>
+  <span class="label">Question</span><span>How has the erosive power of rainfall in Germany changed over the past century, before high-resolution rainfall records existed?</span>
+  <span class="label">Methods</span><span>Convolutional neural networks, spatiotemporal cross-validation, independent station hold-out tests</span>
+  <span class="label">Data</span><span>RADOLAN radar precipitation (2001&ndash;2025), long-term climate records and large-scale climate indicators</span>
+  <span class="label">Outputs</span><span><a href="https://doi.org/10.5194/egusphere-egu26-1408" target="_blank" rel="noopener noreferrer">EGU 2026 abstract</a> &middot; journal article in preparation</span>
+</div>
 
-This **ongoing project** investigates long-term patterns in rainfall erosivity and their implications for soil erosion risk assessment using advanced time series analysis and machine learning approaches.
+**Rainfall erosivity**, the R-factor of the (R)USLE family of models, describes how strongly rainfall can detach and move soil. It is a key input to every soil erosion model. Computing it properly requires **high-resolution rainfall intensities**, which are only available in gridded form for recent decades. This makes it hard to study how erosivity has changed over longer time spans, and to run erosion models consistently through the past.
 
-<br>
+### Approach
 
-### Project Overview
+1. **Targets:** annual erosivity maps for **2001&ndash;2025** are computed from the RADOLAN radar precipitation product using standard intensity-based formulations.
+2. **Learning:** a **convolutional neural network** learns how these erosivity maps relate to predictors that are available much further back in time, such as monthly and annual precipitation statistics, temperature indices and large-scale climate indicators.
+3. **Testing:** the model is evaluated with **spatiotemporal cross-validation** and with **independent rain-gauge stations** held out of training.
+4. **Reconstruction:** the trained model is applied to historical climate records to estimate **annual R-factor maps at 1 km resolution for 1930&ndash;2000**.
 
-Rainfall erosivity, which measures the erosive power of rainfall, is a fundamental factor in soil erosion prediction and conservation planning. This research develops methods to analyze historical patterns and anticipate future trends in erosivity using long-term precipitation data.
+### First insights
 
-<br>
+The reconstruction yields spatially coherent erosivity patterns and **multi-decadal trends** that coarse, aggregated proxies do not capture. This long, consistent record supports soil-erosion risk assessment, conservation planning and climate-change adaptation. It also provides the basis for **forecasting future erosivity** and erosion susceptibility.
 
-### Research Approach
+<div class="caption">
+    Detailed results will be shared here once the journal article is published.
+</div>
 
-The project explores temporal analysis of rainfall erosivity through:
-
-- **Long-term data integration** combining multiple precipitation datasets
-- **Statistical modeling** of relationships between rainfall characteristics and erosivity
-- **Time series analysis** to identify trends and patterns across multiple decades
-- **Machine learning techniques** for pattern recognition and prediction
-- **Spatial-temporal modeling** of erosivity dynamics
-
-<br>
-
-### Study Context
-
-**Location**: Germany  
-**Temporal Focus**: Multi-decadal analysis spanning historical and recent periods
-
-The research leverages high-resolution precipitation data and develops methods to extend erosivity estimates across longer time scales, providing insights into climate variability impacts on erosion potential.
-
-<br>
-
-### Research Significance
-
-This work contributes to:
-
-- **Understanding long-term trends** in rainfall erosivity and their drivers
-- **Improved risk assessment** for soil conservation planning
-- **Climate change adaptation** by analyzing temporal variability in erosion factors
-- **Enhanced modeling capabilities** for erosivity estimation
-- **Decision support tools** for sustainable land management
-
-<br>
-
-### Expected Applications
-
-The research aims to support:
-- Soil conservation policy and planning
-- Climate change impact assessment
-- Agricultural land management decisions
-- Erosion risk mapping and monitoring
-- Long-term environmental trend analysis
-
-<br>
-
-
-
-
+{% cite shokati2026egu %}

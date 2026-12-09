@@ -2,9 +2,9 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: My GitHub repositories showcasing research projects in remote sensing, machine learning, and geospatial analysis for environmental applications.
+description: Open-source code accompanying my research on deep learning for soil erosion and flood segmentation.
 nav: true
-nav_order: 3
+nav_order: 6
 ---
 
 {% if site.data.repositories.github_users %}

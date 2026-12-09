@@ -1,155 +1,67 @@
 ---
 layout: page
-title: Flood Mapping
-description: Using fine-tuned SAM and ResNet-backboned U-Net
+title: Rapid Flood Mapping
+description: Fine-tuned SAM versus ResNet-backboned U-Nets for segmenting flooded areas in aerial imagery.
 img: assets/img/flood-mapping.png
-importance: 4
-category: work
+importance: 2
+category: Foundation models & computer vision
+github: https://github.com/hadi1994shokati/Flood-segmentation
 related_publications: true
 ---
 
-<style>
-  p {
-    text-align: justify;
-    text-justify: inter-word;
-  }
-</style>
+<div class="project-facts">
+  <span class="label">Period</span><span>2025 &ndash; 2026 &middot; <span class="status-badge">Published</span></span>
+  <span class="label">Question</span><span>How do a prompted foundation model and a fully automatic CNN compare for rapid flood mapping after an event?</span>
+  <span class="label">Methods</span><span>Segment Anything Model with point and box prompts; U-Net with ResNet-50 and ResNet-101 encoders</span>
+  <span class="label">Data</span><span><a href="https://www.kaggle.com/datasets/faizalkarim/flood-area-segmentation" target="_blank" rel="noopener noreferrer">Flood Area dataset</a>: 290 UAV and helicopter images with masks</span>
+  <span class="label">Outputs</span><span><a href="https://doi.org/10.5194/hess-30-743-2026" target="_blank" rel="noopener noreferrer">HESS paper</a> &middot; <a href="https://github.com/hadi1994shokati/Flood-segmentation" target="_blank" rel="noopener noreferrer">Code</a> &middot; DBG 2025 talk</span>
+</div>
 
-This project develops efficient deep learning models for rapid flood mapping from aerial imagery, enabling quick identification of flood-affected areas for emergency response and damage assessment. 
+After a flood, emergency teams, authorities and insurers need to know quickly **which areas are under water**. Interpreting aerial images by hand is slow, so this project compares two deep-learning routes to automatic flood segmentation. The first is a fine-tuned foundation model that takes a simple user prompt. The second is a conventional fully automatic network.
 
+### Approach 1: Fine-tuned Segment Anything Model
 
+We fine-tuned SAM on flood imagery and tested two prompt types:
 
-<br>
+| Prompt           | Accuracy | IoU      |
+| ---------------- | -------- | -------- |
+| **Point prompt** | **0.96** | **0.90** |
+| Bounding box     | 0.82     | 0.67     |
 
-### Overview
+Point prompts worked much better. Flood water often runs from one edge of the image to the other, so a bounding box says little about where the boundary is.
 
-Flooding is a major natural hazard that requires rapid response to minimize loss of life and property and to facilitate damage assessment. Aerial imagery, especially from unmanned aerial vehicles (UAVs) and helicopters, plays a crucial role in identifying flood-affected areas. This study presents two state-of-the-art segmentation approaches for automated flood mapping from aerial imagery.
+### Approach 2: U-Net with ResNet encoders
 
-<br>
+| Encoder        | Accuracy | IoU  |
+| -------------- | -------- | ---- |
+| ResNet-50      | 0.87     | 0.72 |
+| **ResNet-101** | **0.88** | **0.74** |
 
-
-### Dataset and Study Area
-
-We used the 
-**<a href="https://www.kaggle.com/datasets/faizalkarim/flood-area-segmentation" target="_blank">Flood Area Dataset</a>**
-Flood Area Dataset comprising 290 images with their corresponding masks. The images were captured after some flood events in different regions using UAVs and helicopters with optical sensors.
-
-<br>
-
-
-### Methodology
-
-We developed and compared two complementary approaches for flood segmentation:
-
-<br>
-
-#### Approach 1: Fine-Tuned Segment Anything Model (SAM)
-
-Building on the success of SAM for image segmentation, we fine-tuned the model specifically for flood detection from aerial imagery. We compared two prompting strategies:
-
-**Point Prompts**: Users click on flooded areas to guide segmentation
-- More flexible and intuitive for complex flood boundaries
-- Better captures irregular flood patterns
-- **Performance**: Accuracy 0.96, IoU 0.90
-
-**Bounding Box (Bbox) Prompts**: Users draw boxes around flooded regions
-- Simpler input method
-- Less effective when floods extend to image edges
-- **Performance**: Accuracy 0.82, IoU 0.67
-
-**Key Finding**: Point prompts significantly outperformed Bbox prompts because flood imagery often shows water extending from edge to edge, making bounding boxes less effective at capturing boundary details.
-
-<br>
-
-#### Approach 2: U-Net with ResNet Backbones
-
-We implemented U-Net architectures with pre-trained ResNet backbones for feature extraction:
-
-**U-Net + ResNet-50**:
-- Standard deep architecture
-- **Performance**: Accuracy 0.87, IoU 0.72
-
-**U-Net + ResNet-101**:
-- Deeper architecture for more complex feature extraction
-- Better segmentation of detailed flood boundaries
-- **Performance**: Accuracy 0.88, IoU 0.74
-
-**Key Finding**: The deeper ResNet-101 backbone improved performance by extracting more complex and detailed features, enhancing U-Net's ability to segment flood-affected areas accurately.
-
-<br>
-
-### Results
-
-#### Performance Comparison
+The deeper encoder extracted richer features and traced detailed flood boundaries better.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/flood-mapping-results.png" title="Performance comparison" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/flood-mapping-results.png" title="Performance comparison" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
-    Performance comparison of fine-tuned SAM (with point and Bbox prompts) and U-Net models (with ResNet-50 and ResNet-101 backbones) for flood segmentation.
+    Fine-tuned SAM (point and box prompts) compared with U-Net (ResNet-50 and ResNet-101 encoders).
 </div>
-
-**Best Overall Performance**: Fine-tuned SAM with point prompts
-- Highest accuracy (0.96) and IoU (0.90)
-- Most suitable for operational flood mapping
-- Requires minimal user interaction
-
-**Best Fully Automated Approach**: U-Net + ResNet-101
-- No prompts required
-- Good performance (Accuracy 0.88, IoU 0.74)
-- Suitable for batch processing of large image datasets
-
-<br>
-
-#### Segmentation Examples
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/flood-segmentation-examples.png" title="Flood segmentation examples" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/flood-segmentation-examples.png" title="Flood segmentation examples" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
-    Examples of flood segmentation results showing original aerial imagery, ground truth, and model predictions across different flood scenarios.
+    Example segmentations of aerial flood images: input, reference mask and predictions.
 </div>
 
-<br>
+### Take-away
 
-### Applications
+- **Best accuracy:** fine-tuned SAM with a single point prompt (IoU 0.90). Only minimal user input is needed.
+- **Best fully automatic option:** U-Net with ResNet-101 (IoU 0.74). It needs no prompts and suits batch processing of large image archives.
 
-The developed models provide valuable tools for multiple stakeholders:
+These tools support **emergency response**, **damage and insurance assessment**, **urban planning**, and the creation of **training data for flood models**. They are much faster and more consistent than manual mapping.
 
-**Emergency Response Teams**
-
-**Insurance Companies**
-
-**Urban Planning and Management**
-
-**Research and Model Development**:
-
-
-
-<br>
-
-### Advantages Over Traditional Methods
-
-- **Speed**: Near real-time processing compared to hours of manual interpretation
-- **Consistency**: Objective, reproducible results across different analysts
-- **Scalability**: Can process large numbers of images automatically
-- **Accuracy**: Surpasses manual interpretation in challenging conditions
-- **Flexibility**: Adaptable to different types of aerial imagery (UAV, helicopter, satellite)
-
-<br>
-
-
-
-### Publication
-
-**Citation:**
-> Shokati, H., Seufferheld, K. D., Fiener, P., & Scholten, T. (2026). Rapid flood mapping from aerial imagery using fine-tuned SAM and ResNet-backboned U-Net. *Hydrology and Earth System Sciences*, 30(5), 743-756.
-
-**DOI**: <a href="https://doi.org/10.5194/hess-30-743-2026" target="_blank">10.5194/hess-30-743-2026</a>
-
-**Status**: Published in Hydrology and Earth System Sciences (HESS)
 {% cite shokati2025floodmapping %}

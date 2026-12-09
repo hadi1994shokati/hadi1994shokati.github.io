@@ -1,0 +1,243 @@
+/*******************************************************************************
+ * Site-specific styles (homepage sections, profile, tweaks)
+ * Uses the theme's CSS variables so it works in light and dark mode.
+ ******************************************************************************/
+
+// Readable body text on content pages
+.post article p {
+  line-height: 1.7;
+}
+
+// Subtitle under the name on the homepage
+.post-header .desc {
+  font-size: 1.05rem;
+  color: var(--global-text-color-light);
+
+  a {
+    color: var(--global-text-color-light);
+    border-bottom: 1px dotted var(--global-text-color-light);
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}
+
+// Profile box: CV button
+.profile .more-info .profile-cv {
+  margin-top: 0.6rem;
+}
+
+.btn-cv {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 999px;
+  color: var(--global-theme-color) !important;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+
+  &:hover {
+    background-color: var(--global-theme-color);
+    color: var(--global-hover-text-color) !important;
+    text-decoration: none;
+  }
+}
+
+// Section headings added in page content (match the layout's h2 headings)
+.section-heading {
+  clear: both;
+  padding-top: 1.5rem;
+}
+
+// Research theme cards
+.research-themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.theme-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--global-divider-color);
+  border-top: 3px solid var(--global-theme-color);
+  border-radius: 0.5rem;
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color) !important;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    text-decoration: none;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 0.6rem 0 0.5rem;
+    color: var(--global-text-color);
+  }
+
+  p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--global-text-color-light);
+    flex-grow: 1;
+    margin-bottom: 0.8rem;
+    text-align: left;
+  }
+}
+
+.theme-icon {
+  width: 2.4rem;
+  height: 2.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  background-color: var(--global-theme-color);
+  color: var(--global-hover-text-color);
+  font-size: 1.1rem;
+}
+
+.theme-link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--global-theme-color);
+
+  i {
+    font-size: 0.75rem;
+    margin-left: 0.2rem;
+    transition: margin-left 0.2s ease;
+  }
+}
+
+.theme-card:hover .theme-link i {
+  margin-left: 0.45rem;
+}
+
+// Toolbox chips
+.toolbox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 2rem;
+}
+
+.toolbox-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--global-text-color-light);
+  margin-right: 0.3rem;
+}
+
+.tool {
+  font-size: 0.8rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--global-divider-color);
+  color: var(--global-text-color);
+}
+
+// Teaching / mentoring cards
+.teaching-entry {
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 0.5rem;
+  background-color: var(--global-card-bg-color);
+
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+  }
+
+  .meta {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.6rem;
+  }
+
+  ul {
+    margin-bottom: 0;
+  }
+}
+
+// CV page: use the site accent instead of red for date badges
+.cv .badge.danger-color-dark {
+  background-color: var(--global-theme-color) !important;
+}
+
+// Project pages: "at a glance" box
+.project-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1.2rem;
+  padding: 1rem 1.2rem;
+  margin: 0.5rem 0 1.8rem;
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 0.5rem;
+  background-color: var(--global-card-bg-color);
+  font-size: 0.92rem;
+
+  .label {
+    font-weight: 600;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--global-text-color-light);
+    padding-top: 0.12rem;
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+
+    .label {
+      padding-top: 0.5rem;
+    }
+  }
+}
+
+// Project status badge
+.status-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--global-theme-color);
+  color: var(--global-theme-color);
+  vertical-align: middle;
+}
+
+// Project overview page: category headings
+.projects h2.category {
+  color: var(--global-text-color);
+  text-align: left;
+  font-size: 1.3rem;
+  font-weight: 500;
+  border-bottom: 2px solid var(--global-theme-color);
+  padding-bottom: 0.3rem;
+}
+
+.projects .category-intro {
+  color: var(--global-text-color-light);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
