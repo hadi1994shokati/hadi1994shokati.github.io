@@ -4,7 +4,6 @@ title: Foundation Models for Mapping Soil Erosion and Floods
 description: Adapting the Segment Anything Model, a general-purpose vision foundation model, so that it maps erosion features and flooded areas in aerial imagery from only a few hundred labelled examples.
 img: /assets/img/projects/foundation-models.jpg
 importance: 2
-status: Published
 period: 2023 – 2026
 topics:
   - Foundation models
@@ -31,17 +30,11 @@ Mapping erosion damage or flooded areas by hand from aerial photos is slow and s
 
 The training data are 405 aerial orthophotos from south-eastern Bavaria, taken within 30 days of erosive rainfall events. Rills, ephemeral gullies and sediment fans were segmented by hand on grassland, vegetated cropland and bare cropland. I fine-tuned the mask decoder of SAM and compared three ways of feeding the images to the model.
 
-<div class="stat-row">
-  <div class="stat"><span class="stat-value">405</span><span class="stat-label">hand-labelled aerial images of erosion and deposition</span></div>
-  <div class="stat"><span class="stat-value">0.75</span><span class="stat-label">IoU on grassland with the best fine-tuning strategy</span></div>
-  <div class="stat"><span class="stat-value">+0.38</span><span class="stat-label">IoU gained on grassland over the original SAM</span></div>
-</div>
-
-Every fine-tuning strategy improved on the original model. Resizing the images and adding a prompt worked best on all three land covers.
+Every fine-tuning strategy improved on the original model. Resizing the images and adding a prompt worked best on all three land covers. On grassland this strategy reached an intersection over union (IoU) of 0.75, which is 0.38 higher than the original SAM.
 
 <div class="figure-wide">
 {% include figure.liquid loading="eager" path="assets/img/Erosion-SAM1.png" alt="Map of Germany with flight locations and examples of manually segmented erosion features" class="img-fluid" zoomable=true %}
-<p class="figure-caption">Left: soil erosion map of Germany with the flight locations. Right: manual segmentation of erosion and deposition features on different land covers. From Shokati et al. (2025), CATENA.</p>
+<p class="figure-caption">Left: soil erosion map of Germany with the flight locations. Right: manual segmentation of erosion and deposition features on different land covers. From Shokati et al. (2025), CATENA, CC BY 4.0.</p>
 </div>
 
 ## Rapid flood mapping
@@ -60,7 +53,7 @@ A single click was enough for the fine-tuned SAM to outline the flooded area acc
 
 <div class="figure-wide figure-narrow">
 {% include figure.liquid path="assets/img/flood-segmentation-examples.png" alt="Aerial flood images with reference masks and model predictions" class="img-fluid" zoomable=true %}
-<p class="figure-caption">Aerial flood images (top row), reference masks and the predictions of the four models. From Shokati et al. (2026), Hydrology and Earth System Sciences.</p>
+<p class="figure-caption">Aerial flood images (top row), reference masks and the predictions of the four models. From Shokati et al. (2026), Hydrology and Earth System Sciences, CC BY 4.0.</p>
 </div>
 
 ## Why it matters

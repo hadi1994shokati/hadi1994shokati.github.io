@@ -59,7 +59,7 @@
         "Forecast future soil erosion susceptibility across space and time.",
         "Reconstructed historical rainfall-erosivity maps, overcoming the lack of high-resolution precipitation records.",
         "Automated large-scale data pipelines, reducing data preparation time by 40%.",
-        "Collaborated with computer-science researchers on advanced deep-learning models and advised MSc students on research design, data analysis and model development."
+        "Collaborated with computer-science researchers on advanced deep-learning models."
       ],
       "period": "2023 – 2026"
     },
@@ -88,18 +88,6 @@
         "Integrated remote sensing and UAV data to identify submarine freshwater springs in the Persian Gulf."
       ],
       "period": "2022"
-    },
-    {
-      "name": "University of Tehran, Iran",
-      "position": "Teaching Assistant",
-      "url": "https://ut.ac.ir/en",
-      "startDate": "2020",
-      "endDate": "2022",
-      "summary": "",
-      "highlights": [
-        "Fluid Mechanics; Design of Surface Irrigation Systems; Design of Drainage and Irrigation Networks; Surface Irrigation Hydraulics."
-      ],
-      "period": "2020 – 2022"
     }
   ],
   "education": [
@@ -136,6 +124,20 @@
       "endDate": "2017",
       "score": "",
       "period": "2017"
+    }
+  ],
+  "teaching": [
+    {
+      "role": "MSc student advising",
+      "institution": "University of Tübingen, Germany",
+      "period": "2023 – 2026",
+      "details": "Research design, data analysis and model development."
+    },
+    {
+      "role": "Teaching Assistant",
+      "institution": "University of Tehran, Iran",
+      "period": "2020 – 2022",
+      "details": "Fluid Mechanics; Design of Surface Irrigation Systems; Design of Drainage and Irrigation Networks; Surface Irrigation Hydraulics."
     }
   ],
   "publications": [

@@ -1,62 +1,64 @@
 ---
 layout: default
 ---
-<div class="home">
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-text">
-      {% if page.eyebrow %}
-        <p class="eyebrow">{{ page.eyebrow }}</p>
+<div class="post about">
+  <header class="post-header">
+    <h1 class="post-title">
+      {% if site.title == 'blank' %}
+        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+        {{ site.last_name }}
+      {% else %}
+        {{ site.title }}
       {% endif %}
-      <h1 class="hero-name">{{ site.first_name }} {{ site.last_name }}</h1>
-      {% if page.lede %}
-        <p class="hero-lede">{{ page.lede }}</p>
-      {% endif %}
-      <div class="hero-actions">
-        {% if page.cv_pdf %}
-          <a class="btn-hs" href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" target="_blank" rel="noopener noreferrer">
-            <i class="fa-solid fa-arrow-down"></i> Download CV
-          </a>
+    </h1>
+    <p class="desc">{{ page.subtitle }}</p>
+  </header>
+
+  <article>
+    {% if page.profile %}
+      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+        {% if page.profile.image %}
+          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+          {% if page.profile.image_circular %}
+            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+          {% else %}
+            {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
+          {% endif %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | remove: 'px' | minus: 30 | times: 0.24 | round }}px, (min-width: 576px) 24vw, 40vw{% endcapture %}
+          {%
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.alt
+            cache_bust=true
+          %}
         {% endif %}
-        <a class="btn-hs btn-hs-ghost" href="{{ '/publications/' | relative_url }}">Publications</a>
-      </div>
-      {% if page.social %}
-        <div class="hero-social">{% include social.liquid %}</div>
-      {% endif %}
-    </div>
-    {% if page.profile.image %}
-      <div class="hero-photo">
-        <img
-          src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
-          alt="Portrait of {{ site.first_name }} {{ site.last_name }}"
-          width="720"
-          height="900"
-        >
+        {% if page.profile.more_info %}
+          <address class="more-info">{{ page.profile.more_info }}</address>
+        {% endif %}
       </div>
     {% endif %}
-  </section>
 
-  <!-- Sections written in _pages/about.md -->
-  {{ content }}
+    <div class="clearfix">{{ content }}</div>
 
-  <!-- News -->
-  {% if page.announcements and page.announcements.enabled %}
-    <section class="home-section">
-      <h2 class="section-label">News</h2>
-      <div class="section-body">
-        {% include news.liquid limit=true %}
-        <p class="section-more"><a href="{{ '/news/' | relative_url }}">All news <i class="fa-solid fa-arrow-right"></i></a></p>
+    <!-- News -->
+    {% if page.announcements and page.announcements.enabled %}
+      <h2>News</h2>
+      {% include news.liquid limit=true %}
+      <p class="more-link"><a href="{{ '/news/' | relative_url }}">All news</a></p>
+    {% endif %}
+
+    <!-- Selected papers -->
+    {% if page.selected_papers %}
+      <h2>Selected publications</h2>
+      {% include selected_papers.liquid %}
+      <p class="more-link"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+    {% endif %}
+
+    <!-- Social -->
+    {% if page.social %}
+      <div class="social">
+        <div class="contact-icons">{% include social.liquid %}</div>
+
+        <div class="contact-note">{{ site.contact_note }}</div>
       </div>
-    </section>
-  {% endif %}
-
-  <!-- Contact -->
-  {% if page.contact %}
-    <section class="home-section">
-      <h2 class="section-label">Contact</h2>
-      <div class="section-body contact-block">
-        {{ page.contact }}
-      </div>
-    </section>
-  {% endif %}
+    {% endif %}
+  </article>
 </div>

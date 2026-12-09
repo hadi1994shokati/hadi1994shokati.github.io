@@ -2,7 +2,7 @@
 layout: cv
 permalink: /cv/
 title: CV
-description: A short version of my curriculum vitae. The PDF has the same content in a printable format.
+description: Academic positions, education, skills and activities.
 nav: true
 nav_order: 3
 cv_pdf: CV_Hadi_Shokati.pdf

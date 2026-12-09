@@ -3,8 +3,7 @@ layout: project
 title: Soil Moisture from Drone to Satellite
 description: Field campaigns with a drone-borne spectrometer, synchronised with satellite overpasses, to measure how much fine-scale sensing and machine learning improve soil moisture mapping.
 img: /assets/img/projects/soil-moisture.jpg
-importance: 4
-status: Published
+importance: 5
 period: 2021 – 2025
 topics:
   - Remote sensing
@@ -29,17 +28,11 @@ Surface soil moisture controls irrigation needs, crop stress, runoff and erosion
 
 ## Field campaigns
 
-Between September 2021 and January 2023 we flew 14 campaigns over bare soil, alfalfa, wheat and maize on a research farm of the University of Tehran. Each flight was timed to a satellite overpass and accompanied by soil sampling. A DJI Matrice 100 carried the CoSpectroCam, a coaxial RGB camera and spectrometer that covers wavelengths from 340 to 1029 nm.
-
-<div class="stat-row">
-  <div class="stat"><span class="stat-value">14</span><span class="stat-label">field campaigns synchronised with satellite overpasses</span></div>
-  <div class="stat"><span class="stat-value">100 ha</span><span class="stat-label">research farm with bare soil, alfalfa, wheat and maize</span></div>
-  <div class="stat"><span class="stat-value">0.89</span><span class="stat-label">R² of the best model with UAV hyperspectral data</span></div>
-</div>
+Between September 2021 and January 2023 we flew 14 campaigns over bare soil, alfalfa, wheat and maize on the 100 ha research farm of the University of Tehran. Each flight was timed to a satellite overpass and accompanied by soil sampling. A DJI Matrice 100 carried the CoSpectroCam, a coaxial RGB camera and spectrometer that covers wavelengths from 340 to 1029 nm.
 
 <div class="figure-wide figure-narrow">
 {% include figure.liquid loading="eager" path="assets/img/uav-equipment.jpg" alt="Drone with spectrometer and camera above a field" class="img-fluid" zoomable=true %}
-<p class="figure-caption">(a) DJI Matrice 100 with the CoSpectroCam and RGB sensors, (b) the CoSpectroCam, (c) the RGB camera.</p>
+<p class="figure-caption">(a) DJI Matrice 100 with the CoSpectroCam and RGB sensors, (b) the CoSpectroCam, (c) the RGB camera. From Shokati et al. (2025), Water, CC BY 4.0.</p>
 </div>
 
 ## What the data show
@@ -55,7 +48,7 @@ The UAV data clearly outperformed both satellites, thanks to their finer spatial
 
 <div class="figure-wide">
 {% include figure.liquid path="assets/img/taylor-diagram-soil-moisture.jpg" alt="Taylor diagrams comparing five machine learning models for three data sources" class="img-fluid" zoomable=true %}
-<p class="figure-caption">Taylor diagrams of five machine learning models based on Sentinel-2, Landsat-8/9 and UAV hyperspectral data. From Shokati et al. (2025), Water.</p>
+<p class="figure-caption">Taylor diagrams of five machine learning models based on Sentinel-2, Landsat-8/9 and UAV hyperspectral data. From Shokati et al. (2025), Water, CC BY 4.0.</p>
 </div>
 
 ## Why it matters

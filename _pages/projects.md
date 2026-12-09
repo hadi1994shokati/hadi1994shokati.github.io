@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Research that connects machine learning with Earth system science, from hybrid models of the carbon and water cycles to foundation models for mapping environmental hazards.
+description: Research at the interface of machine learning and Earth system science, with the current postdoctoral project first.
 nav: true
 nav_order: 1
 ---
@@ -11,26 +11,15 @@ nav_order: 1
 {% assign sorted_projects = site.projects | sort: 'importance' %}
 <div class="project-list">
   {% for project in sorted_projects %}
-    <a class="project-card{% if project.featured %} project-card-featured{% endif %}" href="{{ project.url | relative_url }}">
-      <div class="project-cover">
-        <img src="{{ project.img | relative_url }}" alt="" width="1600" height="1000" {% unless project.featured %}loading="lazy"{% endunless %}>
-      </div>
-      <div class="project-info">
-        <p class="project-kicker">
-          {% if project.status %}<span class="status">{{ project.status }}</span>{% endif %}
-          {% if project.period %}<span>{{ project.period }}</span>{% endif %}
-        </p>
-        <h2 class="project-title">{{ project.title }}</h2>
+    <div class="project-row">
+      <a class="project-thumb" href="{{ project.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ project.img | relative_url }}" alt="" width="1200" height="800" {% unless forloop.first %}loading="lazy"{% endunless %}>
+      </a>
+      <div class="project-text">
+        <h2 class="project-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
         <p class="project-desc">{{ project.description }}</p>
-        {% if project.topics %}
-          <ul class="tag-list">
-            {% for topic in project.topics %}
-              <li>{{ topic }}</li>
-            {% endfor %}
-          </ul>
-        {% endif %}
-        <span class="project-more">Read more <i class="fa-solid fa-arrow-right"></i></span>
+        <p class="project-meta">{% if project.period %}{{ project.period }}{% if project.topics %} &middot; {% endif %}{% endif %}{{ project.topics | join: ' &middot; ' }}</p>
       </div>
-    </a>
+    </div>
   {% endfor %}
 </div>

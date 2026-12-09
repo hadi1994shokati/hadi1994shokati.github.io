@@ -9,18 +9,16 @@
   --global-bg-color: #{$white-color};
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #{$ink-color};
-  --global-text-color-light: #{$ink-color-light};
-  --global-theme-color: #{$ocean-color};
-  --global-hover-color: #0a4f4b;
+  --global-text-color-light: #6b6b6f;
+  --global-theme-color: #{$purple-color};
+  --global-hover-color: #{$purple-color};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$white-color};
-  --global-footer-text-color: #{$ink-color-light};
+  --global-footer-text-color: #6b6b6f;
   --global-footer-link-color: #{$ink-color};
   --global-distill-app-color: #{$grey-color};
-  --global-divider-color: #e3e8e8;
-  --hs-surface: #f4f7f6;
-  --hs-accent-soft: #e7f2f0;
-  --hs-text-strong: #0d151b;
+  --global-divider-color: rgba(0, 0, 0, 0.12);
+  --global-accent-tint: #{rgba($purple-color, 0.06)};
   --global-card-bg-color: #{$white-color};
   --global-highlight-color: #{$red-color-dark};
   --global-back-to-top-bg-color: rgba(
@@ -81,22 +79,20 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{$paper-color-dark};
+  --global-bg-color: #{$grey-color-dark};
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #dde5e5;
-  --global-text-color-light: #93a2a7;
-  --global-theme-color: #{$accent-color-bright};
-  --global-hover-color: #8be0d6;
+  --global-text-color: #{$grey-color-light};
+  --global-text-color-light: #9a9a9e;
+  --global-theme-color: #{$lilac-color};
+  --global-hover-color: #{$lilac-color};
   --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$paper-color-dark};
-  --global-footer-text-color: #93a2a7;
-  --global-footer-link-color: #dde5e5;
+  --global-footer-bg-color: #{$grey-color-dark};
+  --global-footer-text-color: #9a9a9e;
+  --global-footer-link-color: #{$grey-color-light};
   --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #243035;
-  --global-card-bg-color: #151e22;
-  --hs-surface: #151e22;
-  --hs-accent-soft: #14302f;
-  --hs-text-strong: #f2f6f6;
+  --global-divider-color: #424246;
+  --global-accent-tint: #{rgba($lilac-color, 0.1)};
+  --global-card-bg-color: #{$grey-900};
   --global-back-to-top-bg-color: rgba(
     #{color.channel($white-color, "red", $space: rgb)},
     #{color.channel($white-color, "green", $space: rgb)},

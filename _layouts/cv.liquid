@@ -3,135 +3,143 @@ layout: default
 ---
 {% comment %} The CV is rendered from assets/json/resume.json (loaded as site.data.resume). {% endcomment %}
 {% assign cv = site.data.resume %}
-<div class="cv-page">
-  <header class="page-header">
-    <h1 class="page-title">{{ page.title }}</h1>
-    {% if page.description %}
-      <p class="page-lede">{{ page.description }}</p>
-    {% endif %}
-    {% if page.cv_pdf %}
-      <p class="page-actions">
-        <a class="btn-hs" href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" target="_blank" rel="noopener noreferrer">
-          <i class="fa-solid fa-arrow-down"></i> Download PDF
+<div class="post cv-page">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">
+      {{ page.description }}
+      {% if page.cv_pdf %}
+        <a href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <i class="fa-regular fa-file-pdf"></i> PDF version
         </a>
-      </p>
-    {% endif %}
+      {% endif %}
+    </p>
   </header>
 
-  {% if cv.basics.summary %}
-    <section class="home-section">
-      <h2 class="section-label">Summary</h2>
-      <div class="section-body prose">
-        <p>{{ cv.basics.summary }}</p>
-      </div>
-    </section>
-  {% endif %}
+  <article>
+    <div class="cv-layout">
+      <div class="cv-main">
+        {% if cv.work %}
+          <section>
+            <h2>Experience</h2>
+            <ol class="cv-timeline">
+              {% for job in cv.work %}
+                <li>
+                  <div class="cv-when">{{ job.period }}</div>
+                  <div class="cv-entry">
+                    <h3 class="cv-role">{{ job.position }}</h3>
+                    <p class="cv-org">{{ job.name }}</p>
+                    {% if job.summary and job.summary != '' %}
+                      <p class="cv-note">{{ job.summary }}</p>
+                    {% endif %}
+                    {% if job.highlights.size > 0 %}
+                      <ul>
+                        {% for item in job.highlights %}
+                          <li>{{ item }}</li>
+                        {% endfor %}
+                      </ul>
+                    {% endif %}
+                  </div>
+                </li>
+              {% endfor %}
+            </ol>
+          </section>
+        {% endif %}
 
-  {% if cv.work %}
-    <section class="home-section">
-      <h2 class="section-label">Experience</h2>
-      <div class="section-body">
-        {% for job in cv.work %}
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3>{{ job.position }}</h3>
-              <span class="when">{{ job.period }}</span>
-            </div>
-            <p class="where">{{ job.name }}</p>
-            {% if job.summary and job.summary != '' %}
-              <p class="cv-note">{{ job.summary }}</p>
-            {% endif %}
-            {% if job.highlights.size > 0 %}
-              <ul>
-                {% for item in job.highlights %}
-                  <li>{{ item }}</li>
-                {% endfor %}
-              </ul>
-            {% endif %}
-          </div>
-        {% endfor %}
-      </div>
-    </section>
-  {% endif %}
+        {% if cv.education %}
+          <section>
+            <h2>Education</h2>
+            <ol class="cv-timeline">
+              {% for school in cv.education %}
+                <li>
+                  <div class="cv-when">{{ school.period }}</div>
+                  <div class="cv-entry">
+                    <h3 class="cv-role">{{ school.studyType }}, {{ school.area }}</h3>
+                    <p class="cv-org">{{ school.institution }}</p>
+                    {% for item in school.courses %}
+                      <p class="cv-note">{{ item }}</p>
+                    {% endfor %}
+                  </div>
+                </li>
+              {% endfor %}
+            </ol>
+          </section>
+        {% endif %}
 
-  {% if cv.education %}
-    <section class="home-section">
-      <h2 class="section-label">Education</h2>
-      <div class="section-body">
-        {% for school in cv.education %}
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <h3>{{ school.studyType }}, {{ school.area }}</h3>
-              <span class="when">{{ school.period }}</span>
-            </div>
-            <p class="where">{{ school.institution }}</p>
-            {% if school.courses.size > 0 %}
-              <ul>
-                {% for item in school.courses %}
-                  <li>{{ item }}</li>
-                {% endfor %}
-              </ul>
-            {% endif %}
-          </div>
-        {% endfor %}
+        {% if cv.conferences %}
+          <section>
+            <h2>Conference presentations</h2>
+            <ul class="cv-rows">
+              {% for talk in cv.conferences %}
+                <li>
+                  <span class="cv-when">{{ talk.Date }}</span>
+                  <span>
+                    {{ talk.name }}
+                    <span class="cv-sub">{{ talk.Conference }}</span>
+                  </span>
+                </li>
+              {% endfor %}
+            </ul>
+            <p class="more-link">Journal articles and abstracts are on the <a href="{{ '/publications/' | relative_url }}">publications page</a>.</p>
+          </section>
+        {% endif %}
       </div>
-    </section>
-  {% endif %}
 
-  {% if cv.skills %}
-    <section class="home-section">
-      <h2 class="section-label">Technical skills</h2>
-      <div class="section-body">
-        <ul class="cv-list">
-          {% for skill in cv.skills %}
-            <li>
-              <span class="cv-list-key">{{ skill.name }}</span>
-              <span class="cv-list-value">{{ skill.keywords | join: ', ' }}</span>
-            </li>
-          {% endfor %}
-        </ul>
-      </div>
-    </section>
-  {% endif %}
+      <aside class="cv-side">
+        {% if cv.skills %}
+          <section>
+            <h2>Technical skills</h2>
+            <dl class="cv-skills">
+              {% for skill in cv.skills %}
+                <div>
+                  <dt>{% if skill.icon and skill.icon != '' %}<i class="{{ skill.icon }}" aria-hidden="true"></i>{% endif %}{{ skill.name }}</dt>
+                  <dd>{{ skill.keywords | join: ', ' }}</dd>
+                </div>
+              {% endfor %}
+            </dl>
+          </section>
+        {% endif %}
 
-  {% if cv.languages %}
-    <section class="home-section">
-      <h2 class="section-label">Languages</h2>
-      <div class="section-body">
-        <ul class="cv-list">
-          {% for item in cv.languages %}
-            <li>
-              <span class="cv-list-key">{{ item.language }}</span>
-              <span class="cv-list-value">{{ item.fluency }}</span>
-            </li>
-          {% endfor %}
-        </ul>
-      </div>
-    </section>
-  {% endif %}
+        {% if cv.languages %}
+          <section>
+            <h2>Languages</h2>
+            <ul class="cv-pairs">
+              {% for item in cv.languages %}
+                <li><span>{{ item.language }}</span><span>{{ item.fluency }}</span></li>
+              {% endfor %}
+            </ul>
+          </section>
+        {% endif %}
 
-  {% if cv.certificates %}
-    <section class="home-section">
-      <h2 class="section-label">Certifications &amp; training</h2>
-      <div class="section-body">
-        <ul class="cv-list">
-          {% for item in cv.certificates %}
-            <li>
-              <span class="cv-list-key">{{ item.date }}</span>
-              <span class="cv-list-value">
-                {{ item.name }}{% if item.issuer and item.issuer != '' %}<span class="cv-list-meta">, {{ item.issuer }}</span>{% endif %}
-              </span>
-            </li>
-          {% endfor %}
-        </ul>
-      </div>
-    </section>
-  {% endif %}
+        {% if cv.teaching %}
+          <section>
+            <h2>Teaching and supervision</h2>
+            <ul class="cv-items">
+              {% for item in cv.teaching %}
+                <li>
+                  <strong>{{ item.role }}</strong>
+                  <span class="cv-sub">{{ item.institution }}, {{ item.period }}</span>
+                  {{ item.details }}
+                </li>
+              {% endfor %}
+            </ul>
+          </section>
+        {% endif %}
 
-  <section class="home-section">
-    <h2 class="section-label">Publications</h2>
-    <div class="section-body">
-      <p>The full list is on the <a href="{{ '/publications/' | relative_url }}">publications page</a>.</p>
+        {% if cv.certificates %}
+          <section>
+            <h2>Schools and workshops</h2>
+            <ul class="cv-items">
+              {% for item in cv.certificates %}
+                <li>
+                  {{ item.name }}
+                  <span class="cv-sub">{% if item.issuer and item.issuer != '' %}{{ item.issuer }}, {% endif %}{{ item.date }}</span>
+                </li>
+              {% endfor %}
+            </ul>
+          </section>
+        {% endif %}
+      </aside>
     </div>
-  </section>
+  </article>
 </div>

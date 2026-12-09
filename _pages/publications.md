@@ -2,14 +2,14 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Peer-reviewed journal articles and conference contributions, newest first.
+description: Journal articles and conference contributions, newest first.
 nav: true
 nav_order: 2
 ---
 
 <!-- The lists are generated from _bibliography/papers.bib -->
 
-<p class="pub-intro">Citation metrics are on my <a href="https://scholar.google.com/citations?user=thqzx8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Entries with a <em>Code</em> button have an open-source implementation on GitHub.</p>
+<p class="pub-intro">Citation metrics are on my <a href="https://scholar.google.com/citations?user=thqzx8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.</p>
 
 <div class="publications">
 
@@ -20,3 +20,5 @@ nav_order: 2
 {% bibliography -q @inproceedings %}
 
 </div>
+
+<p class="pub-note">The preview images are details of figures from the respective open-access articles, which are published under a CC BY 4.0 licence.</p>

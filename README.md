@@ -6,9 +6,10 @@ Source code for **[hadi1994shokati.github.io](https://hadi1994shokati.github.io/
 
 | What                              | File                                                      |
 | --------------------------------- | --------------------------------------------------------- |
-| Homepage text, interests, history | `_pages/about.md` (layout in `_layouts/about.liquid`)     |
+| Homepage text, address, interests | `_pages/about.md` (layout in `_layouts/about.liquid`)     |
 | News items                        | `_news/*.md` (one file per item)                          |
 | Publications                      | `_bibliography/papers.bib`                                |
+| Publication preview images        | `assets/img/publication_preview/`                         |
 | Projects                          | `_projects/*.md` (layout in `_layouts/project.liquid`)    |
 | Project cover images              | `assets/img/projects/`                                    |
 | CV page                           | `assets/json/resume.json` (layout in `_layouts/cv.liquid`) |
@@ -33,22 +34,20 @@ related_posts: false
 New paper in **Journal Name**. [[Paper]](https://doi.org/...)
 ```
 
-The homepage shows the three most recent items; the full list is at `/news/`. Name files `YYYY-MM-...` so they sort chronologically.
+The homepage shows the four most recent items (`announcements.limit` in `_pages/about.md`); the full list is at `/news/`. Name files `YYYY-MM-...` so they sort chronologically.
 
 ### Adding or editing a project
 
-Each project is one Markdown file in `_projects/`. The front matter controls the card on the Projects page and the header of the project page:
+Each project is one Markdown file in `_projects/`. The front matter controls the entry on the Projects page and the header of the project page:
 
 ```yaml
 ---
 layout: project
 title: Project title
-description: One or two sentences shown on the card and under the title.
-img: /assets/img/projects/cover.jpg # 16:10 cover image
+description: One or two sentences shown on the Projects page and under the title.
+img: /assets/img/projects/cover.jpg # 3:2 image, 1200 x 800 px, ideally a figure from the work itself
 importance: 2 # position on the Projects page (1 comes first)
-featured: false # true gives the project the large card at the top
-status: Published
-period: 2023 – 2026
+period: 2023 – 2026 # optional
 topics: [Topic one, Topic two]
 facts:
   - label: Methods
@@ -59,9 +58,21 @@ related_publications: true # lists the papers cited at the end of the file
 
 To list papers under a project, end the file with `<div class="cite-keys">{% cite key1 key2 %}</div>`, using the keys from `papers.bib`.
 
+### Publications
+
+Entries come from `_bibliography/papers.bib`. Useful fields:
+
+- `abbr={SOIL}`: the venue label shown next to the entry (filled for journal articles, outlined for conference contributions).
+- `preview={file.jpg}`: an optional preview image from `assets/img/publication_preview/` (3:2, about 600 x 400 px). Use a figure from the paper itself and check that its licence allows reuse.
+- `selected={true}`: also lists the paper under "Selected publications" on the homepage.
+
 ### Keeping the CV consistent
 
-The CV page is generated from `assets/json/resume.json`, and the download button serves `assets/pdf/CV_Hadi_Shokati.pdf`. When one changes, update the other.
+The CV page is generated from `assets/json/resume.json` (`work`, `education`, `conferences`, `skills`, `languages`, `teaching`, `certificates`), and the "PDF version" link serves `assets/pdf/CV_Hadi_Shokati.pdf`. When one changes, update the other.
+
+### Design
+
+The site keeps the al-folio design. `_sass/_base.scss` is the theme's own stylesheet; `_sass/_custom.scss` holds the site-specific additions, and the accent colour (purple, with a lighter lilac in dark mode) is set in `_sass/_themes.scss`.
 
 ## Local preview
 
