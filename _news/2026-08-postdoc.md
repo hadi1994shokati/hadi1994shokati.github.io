@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:rocket: I joined the **Department of Computer Science** at the University of Tübingen as a **Postdoctoral Researcher**, working on machine learning for Earth system modelling.
+:rocket: I am now a **Postdoctoral Researcher** in the [Distributed Intelligence / Autonomous Learning Group](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/distributed-intelligence/) of Prof. Georg Martius at the University of Tübingen. Within the EU project [AI4PEX](https://cordis.europa.eu/project/id/101137682), I work on [differentiable hybrid modelling](/projects/0_hybrid_modelling/) of terrestrial carbon and water dynamics.

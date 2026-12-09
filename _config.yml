@@ -11,10 +11,10 @@ contact_note: >
   <a href="mailto:hadi.shokati@uni-tuebingen.de">email</a>.
 description: >- # the ">-" symbol means to ignore newlines until "footer_text:"
   Hadi Shokati is a postdoctoral researcher in Computer Science at the University of Tübingen,
-  developing interpretable, physics-aware machine learning for Earth system modelling, remote sensing and environmental hazards.
+  working at the intersection of machine learning, Earth system modelling, environmental science and geospatial analysis.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> and hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Hadi Shokati, machine learning, deep learning, Earth system modelling, remote sensing, computer vision, segment anything model, soil erosion, flood mapping, soil moisture, UAV, University of Tübingen
+keywords: Hadi Shokati, machine learning, scientific machine learning, hybrid modelling, differentiable modelling, equation learning, Earth system modelling, deep learning, remote sensing, computer vision, segment anything model, soil erosion, flood mapping, soil moisture, UAV, University of Tübingen
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🌍 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Hadi Shokati",
-    "label": "Postdoctoral Researcher, Department of Computer Science, University of Tübingen",
+    "label": "Postdoctoral Researcher, Distributed Intelligence / Autonomous Learning Group, Department of Computer Science, University of Tübingen",
     "image": "",
     "email": "hadi.shokati@uni-tuebingen.de",
     "phone": "(+49) 15901384204",
     "url": "https://hadi1994shokati.github.io/",
-    "summary": "Postdoctoral researcher specializing in machine learning for Earth system modelling. My research develops data-driven and physics-aware AI methods, including deep learning, foundation model fine-tuning, forecasting, spatiotemporal modelling and hybrid AI approaches, with extensive experience in computer vision, remote sensing, geospatial data analysis and scientific machine learning.",
+    "summary": "Postdoctoral researcher working at the intersection of machine learning, Earth system modelling, environmental science and geospatial analysis. I develop data-driven and physics-aware AI methods, including differentiable hybrid modelling, scientific machine learning, deep learning, foundation model fine-tuning and spatiotemporal modelling, with extensive experience in computer vision, remote sensing and geospatial data analysis.",
     "location": {
       "address": "Office: 00-30/A24, Maria-von-Linden-Straße 6",
       "postalCode": "72076",
@@ -34,13 +34,16 @@
   },
   "work": [
     {
-      "name": "Autonomous Learning Group (Prof. Georg Martius), Department of Computer Science, University of Tübingen, Germany",
+      "name": "Distributed Intelligence / Autonomous Learning Group (Prof. Georg Martius), Department of Computer Science, University of Tübingen, Germany",
       "position": "Postdoctoral Researcher",
-      "url": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/distributed-intelligence/team/dr-hadi-shokati/",
+      "url": "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/distributed-intelligence/",
       "startDate": "2026-08",
       "endDate": "",
-      "summary": "Developing interpretable, physics-aware machine learning methods for Earth system modelling.",
-      "highlights": []
+      "summary": "EU Horizon Europe project AI4PEX: integrating process-based Earth system models with machine learning.",
+      "highlights": [
+        "Develop differentiable hybrid models that combine process-based modelling with neural networks, symbolic regression and equation learning (EQL).",
+        "Work with the SINDBAD modelling framework to improve the representation of terrestrial carbon and water dynamics, vegetation responses to environmental stress and ecosystem memory effects."
+      ]
     },
     {
       "name": "Department of Geosciences, University of Tübingen, Germany",
@@ -104,12 +107,13 @@
       "endDate": "2026-07",
       "score": "",
       "courses": [
-        "Thesis: A unified framework for advancing soil erosion and flood assessment through deep learning and process-based modeling"
+        "Thesis: A unified framework for advancing soil erosion and flood assessment through deep learning and process-based modeling",
+        "Defended 21 July 2026"
       ]
     },
     {
       "institution": "Tarbiat Modares University, Iran",
-      "url": "https://www.modares.ac.ir/en",
+      "url": "https://en.modares.ac.ir/",
       "area": "Water Engineering and Sciences",
       "studyType": "MSc",
       "startDate": "2017",
@@ -118,7 +122,7 @@
     },
     {
       "institution": "University of Mohaghegh Ardabili, Iran",
-      "url": "https://uma.ac.ir/en",
+      "url": "",
       "area": "Water Engineering and Sciences",
       "studyType": "BSc",
       "startDate": "2017",
@@ -351,6 +355,14 @@
   ],
   "interests": [
     {
+      "name": "Hybrid modelling & scientific machine learning",
+      "icon": "fa-solid fa-tag"
+    },
+    {
+      "name": "Terrestrial carbon & water cycles",
+      "icon": "fa-solid fa-tag"
+    },
+    {
       "name": "Machine learning for Earth system science",
       "icon": "fa-solid fa-tag"
     },
@@ -413,154 +425,6 @@
       "url": "https://www.uni-augsburg.de/en/fakultaet/fai/geo/prof/georwa/team/p-fiener/",
       "email": "peter.fiener@geo.uni-augsburg.de",
       "reference": "Professor at the Department of Water and Soil Resource Research, Institute of Geography, University of Augsburg, Germany"
-    }
-  ],
-  "projects": [
-    {
-      "name": "Erosion-SAM",
-      "summary": "The Erosion-SAM project focuses on the automatic detection of soil erosion and deposition in aerial imagery. After heavy rainfall events, high-resolution aerial images were captured over affected areas. Erosion and deposition features were then manually segmented. These annotated images were used to fine-tune the Segment Anything Model (SAM) through transfer learning, addressing the common issue of limited labeled data in soil erosion studies. The resulting Erosion-SAM model can accurately identify erosion and deposition features from aerial images without additional training. Its outputs are valuable for training and validating machine learning models, as well as for environmental monitoring, natural resource management, and insurance assessments.",
-      "highlights": [
-        "Fine-tuning",
-        "Transfer Learning",
-        "Soil Erosion",
-        "Segment Anything Model (SAM)"
-      ],
-      "startDate": "Aug 2023",
-      "endDate": "Nov 2024",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0341816225002565"
-    },
-    {
-      "name": "Soil Erosion Modeling",
-      "summary": "This project employs a hybrid modeling approach to estimate soil erosion. First, erosion and deposition are modeled using the WATSEDM framework. The resulting outputs, along with additional datasets, are then used as inputs for a deep learning model. For validation, outputs from our previous project, (Erosion-SAM) are utilized. This approach can provide a more accurate and robust prediction of soil erosion patterns by combining the strengths of physically-based models with the adaptive capabilities of machine learning.",
-      "highlights": [
-        "Soil Erosion",
-        "Hybrid Modeling",
-        "WaTEM/SEDEM",
-        "Deep Learning"
-      ],
-      "startDate": "May 2025",
-      "endDate": "Ongoing",
-      "url": ""
-    },
-    {
-      "name": "Rainfall Erosivity Forecasting",
-      "summary": "In this project, we investigate the relationship between rainfall data and monthly rainfall erosivity for the period with available high-resolution precipitation records. We then extend this relationship backward in time to reconstruct historical erosivity. Using this long-term time series, we forecast future erosivity patterns with a ConvLSTM model. This approach allows for a better understanding of past trends, provides a foundation for predicting future soil erosion risks, and supports more informed land management and conservation planning.",
-      "highlights": [
-        "Rainfall Erosivity",
-        "Time Series Analysis",
-        "ConvLSTM",
-        "Forecasting"
-      ],
-      "startDate": "May 2025",
-      "endDate": "Ongoing",
-      "url": ""
-    },
-    {
-      "name": "Rapid Flood Mapping",
-      "summary": "The Rapid Flood Mapping project compares two deep learning approaches for detecting flooded areas from aerial imagery: a fine-tuned Segment Anything Model (SAM) and a U-Net with a ResNet backbone. High-resolution aerial images captured shortly after major flood events were used to train and evaluate both models. This project demonstrates the potential of AI-driven flood mapping for rapid disaster assessment, emergency response planning, infrastructure risk analysis, and environmental monitoring, enabling authorities and organizations to make faster and more informed decisions in the aftermath of floods.",
-      "highlights": [
-        "Fine-tuning",
-        "Transfer Learning",
-        "Flood",
-        "Segment Anything Model (SAM)",
-        "U-Net",
-        "ResNet"
-      ],
-      "startDate": "Jan 2025",
-      "endDate": "May 2025",
-      "url": "https://hess.copernicus.org/articles/30/743/2026/"
-    },
-    {
-      "name": "Soil Moisture Estimation",
-      "summary": "This project compares the effectiveness of UAV-based hyperspectral data and satellite-based multispectral data for estimating surface soil moisture using  machine learning. High-resolution hyperspectral imagery was collected using UAVs, while multispectral data was obtained from Sentinel-2 and Landsat-8/9 satellites. Several machine learning models were trained and evaluated on both datasets. The study demonstrates that UAV-based hyperspectral sensing, combined with machine learning, can provide higher-resolution and more accurate soil moisture maps, which are valuable for precision agriculture, hydrology, and resource management.",
-      "highlights": [
-        "Soil Moisture",
-        "Hyperspectral",
-        "Multispectral",
-        "Machine Learning",
-        "Random Forest"
-      ],
-      "startDate": "Jan 2021",
-      "endDate": "Dec 2023",
-      "url": "https://www.mdpi.com/2072-4292/16/11/1962"
-    },
-    {
-      "name": "Potential of Visible UAV Imagery in Soil Moisture Estimation",
-      "summary": "This project investigates the potential of high-resolution visible UAV imagery to estimate surface soil moisture. By capturing aerial images immediately after irrigation and rainfall events, the project extracts spectral indices that are sensitive to soil moisture variations. These indices are then analyzed to assess the relationship between image-derived data and in-situ soil moisture measurements. The study demonstrates that UAV-based visible imagery can provide a low-cost and rapid method for monitoring soil moisture, offering valuable insights for precision agriculture, irrigation management, and sustainable land use planning.",
-      "highlights": [
-        "Soil Moisture",
-        "Visible Imagery",
-        "UAV",
-        "Machine Learning"
-      ],
-      "startDate": "Jan 2021",
-      "endDate": "Dec 2023",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352938523001581"
-    },
-    {
-      "name": "WaTEM/SEDEM Model Assessment using GLUE",
-      "summary": "This project evaluates the performance of the WaTEM/SEDEM soil erosion model using the Generalized Likelihood Uncertainty Estimation (GLUE) framework. By applying the model to agricultural watersheds optimized for soil conservation, the study assesses its ability to simulate soil erosion, transport, and deposition processes. The GLUE approach allows for a comprehensive uncertainty analysis, providing insights into model reliability and identifying key parameters influencing model outputs. The findings contribute to improving soil erosion modeling practices and inform land management strategies aimed at reducing soil loss and enhancing conservation efforts.",
-      "highlights": [
-        "Soil Erosion",
-        "WaTEM/SEDEM",
-        "GLUE",
-        "Uncertainty Analysis"
-      ],
-      "startDate": "Jan 2021",
-      "endDate": "Dec 2024",
-      "url": "https://soil.copernicus.org/articles/12/301/2026/"
-    },
-    {
-      "name": "Land Suitability Assessment for Wheat Cultivation",
-      "summary": "This project assesses land suitability for wheat cultivation using an ensemble approach that combines advanced multi-criteria decision models and machine learning techniques. By integrating various environmental, climatic, and soil factors, the study evaluates the potential of different land areas for optimal wheat growth. The ensemble method enhances the accuracy and reliability of suitability assessments, providing valuable insights for agricultural planning, resource management, and sustainable land use practices. The results support decision-making processes aimed at improving crop yields and ensuring food security.",
-      "highlights": [
-        "Land Suitability",
-        "Wheat Cultivation",
-        "Multi-Criteria Decision Models",
-        "Machine Learning",
-        "Ensemble Approach"
-      ],
-      "startDate": "Jan 2022",
-      "endDate": "Dec 2024",
-      "url": "https://www.mdpi.com/2072-4292/16/14/2566"
-    },
-    {
-      "name": "Forest Fire Susceptibility Mapping",
-      "summary": "This project develops a bi-layer predictive ensemble (BIPE) framework for mapping forest fire susceptibility across Germany. By integrating multiple machine learning algorithms and environmental factors, the BIPE approach enhances the accuracy of fire risk predictions. The study identifies high-risk areas, providing valuable information for forest management, fire prevention strategies, and emergency response planning. The results contribute to improving our understanding of forest fire dynamics and support efforts to mitigate the impacts of wildfires on ecosystems and communities.",
-      "highlights": [
-        "Forest Fire",
-        "Susceptibility Mapping",
-        "Machine Learning"
-      ],
-      "startDate": "Jan 2022",
-      "endDate": "Dec 2024",
-      "url": "https://www.mdpi.com/2072-4292/17/1/7"
-    },
-    {
-      "name": "Precipitation Product Accuracy Evaluation using Google Earth Engine",
-      "summary": "This project evaluates the accuracy of various satellite-based precipitation products over Utah using the Google Earth Engine platform. By comparing satellite data with ground-based observations, the study assesses the performance of different precipitation datasets in capturing spatial and temporal variability. The research provides insights into the strengths and limitations of each product, informing their appropriate use in hydrological modeling, climate studies, and water resource management. The findings contribute to improving the reliability of precipitation data for various applications.",
-      "highlights": [
-        "Precipitation Products",
-        "Google Earth Engine",
-        "Accuracy Evaluation",
-        "Satellite Data"
-      ],
-      "startDate": "Jan 2021",
-      "endDate": "Dec 2022",
-      "url": "https://jdesert.ut.ac.ir/article_93548.html"
-    },
-    {
-      "name": "Fresh water springs identification",
-      "summary": "In this project, we aimed to identify submarine freshwater springs using remote sensing data. By analyzing multiple derived layers along with field measurements, we successfully located freshwater springs beneath the Persian Gulf. This approach not only enhances our understanding of underwater hydrogeology but also provides valuable information for coastal water resource management, environmental monitoring, and sustainable exploitation of submarine freshwater sources.",
-      "highlights": [
-        "Freshwater Springs",
-        "Remote Sensing",
-        "Hydrogeology",
-        "Environmental Monitoring"
-      ],
-      "startDate": "Jan 2022",
-      "endDate": "Apr 2022",
-      "url": ""
     }
   ],
   "conferences": [

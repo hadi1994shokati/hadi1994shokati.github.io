@@ -4,12 +4,12 @@ title: Soil Erosion Modelling
 description: Testing process-based erosion models across scales and coupling them with deep learning.
 img: assets/img/erosion-modeling.png
 importance: 3
-category: Earth system & soil erosion modelling
+category: Process-based & data-driven erosion modelling
 related_publications: true
 ---
 
 <div class="project-facts">
-  <span class="label">Period</span><span>2023 &ndash; present &middot; <span class="status-badge">Ongoing</span></span>
+  <span class="label">Period</span><span>2023 &ndash; 2026 &middot; <span class="status-badge">PhD research</span></span>
   <span class="label">Question</span><span>How far can we trust process-based erosion models at the landscape scale, and can machine learning close the gaps?</span>
   <span class="label">Methods</span><span>WaTEM/SEDEM, GLUE uncertainty analysis, multi-scale validation, hybrid process-based and deep-learning modelling</span>
   <span class="label">Data</span><span>Long-term monitored micro-watersheds, event-based erosion maps from orthophotos, catchment sediment-delivery records (southern Germany)</span>
@@ -30,8 +30,8 @@ We applied WaTEM/SEDEM to **six intensively monitored micro-scale watersheds** (
 
 Building on this, we evaluate the model against **internal soil redistribution** rather than only outlet loads. The evaluation runs in a 405 km² catchment in southern Germany. It compares simulations with erosion classes mapped from 2011&ndash;2012 orthophotos at the field scale, and with deposition mapped in grassland below eroding fields. A conventional comparison of sediment loads at the outlet completes it. This multi-step validation shows where the model's uncertainty comes from.
 
-### Hybrid physics&ndash;ML modelling (ongoing)
+### Hybrid physics&ndash;ML modelling
 
-The current step couples the two worlds. Process-based simulations and environmental datasets are used as inputs to a **deep-learning model**. Erosion maps produced automatically by [Erosion-SAM]({{ '/projects/1_project/' | relative_url }}) serve as independent validation data. This addresses one of the main bottlenecks in erosion research, the scarcity of spatially explicit validation data. The aim is more accurate and transferable predictions of where erosion and deposition occur, including **future erosion susceptibility** under changing climate (see [rainfall erosivity]({{ '/projects/3_project/' | relative_url }})).
+The final step of this work couples the two worlds. Process-based simulations and environmental datasets are used as inputs to a **deep-learning model**. Erosion maps produced automatically by [Erosion-SAM]({{ '/projects/1_project/' | relative_url }}) serve as independent validation data. This addresses one of the main bottlenecks in erosion research, the scarcity of spatially explicit validation data. The aim is more accurate and transferable predictions of where erosion and deposition occur, including **future erosion susceptibility** under changing climate (see [rainfall erosivity]({{ '/projects/3_project/' | relative_url }})).
 
 {% cite shokati2025glue seufferheld2026egu seufferheld2025egu %}

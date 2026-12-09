@@ -9,9 +9,9 @@ nav_order: 4
 
 <div class="teaching-entry">
   <h3>Student supervision</h3>
-  <div class="meta">University of Tübingen, Germany &middot; 2023&ndash;present</div>
+  <div class="meta">Department of Geosciences, University of Tübingen, Germany &middot; 2023&ndash;2026</div>
   <ul>
-    <li>Advising MSc students on research design, data analysis and model development in machine learning, remote sensing and soil erosion modelling.</li>
+    <li>Advised MSc students on research design, data analysis and model development in machine learning, remote sensing and soil erosion modelling.</li>
   </ul>
 </div>
 

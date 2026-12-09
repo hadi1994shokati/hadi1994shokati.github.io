@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Rainfall Erosivity Reconstruction
-description: Deep learning to reconstruct a century of rainfall erosivity across Germany at 1 km resolution.
+description: Deep learning to reconstruct historical rainfall erosivity across Germany at 1 km resolution, back to 1930.
 img: assets/img/rainfall-erosivity.png
 importance: 4
-category: Earth system & soil erosion modelling
+category: Process-based & data-driven erosion modelling
 related_publications: true
 ---
 
@@ -25,12 +25,12 @@ related_publications: true
 3. **Testing:** the model is evaluated with **spatiotemporal cross-validation** and with **independent rain-gauge stations** held out of training.
 4. **Reconstruction:** the trained model is applied to historical climate records to estimate **annual R-factor maps at 1 km resolution for 1930&ndash;2000**.
 
-### First insights
+### Why it matters
 
-The reconstruction yields spatially coherent erosivity patterns and **multi-decadal trends** that coarse, aggregated proxies do not capture. This long, consistent record supports soil-erosion risk assessment, conservation planning and climate-change adaptation. It also provides the basis for **forecasting future erosivity** and erosion susceptibility.
+A long, consistent erosivity record makes it possible to study how the erosive power of rainfall has changed over time. It is also needed to run soil erosion models consistently through the past, and to support erosion-risk assessment, conservation planning and climate-change adaptation.
 
 <div class="caption">
-    Detailed results will be shared here once the journal article is published.
+    This project is not yet published. Results will be added here once the journal article is out; until then, only the public <a href="https://doi.org/10.5194/egusphere-egu26-1408" target="_blank" rel="noopener noreferrer">EGU 2026 abstract</a> is available.
 </div>
 
 {% cite shokati2026egu %}

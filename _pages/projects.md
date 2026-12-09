@@ -2,14 +2,16 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects in machine learning, remote sensing and Earth system modelling. Click a card for methods, data and results.
+description: Research at the intersection of machine learning, Earth system modelling, environmental science and geospatial analysis. Click a card for the question, methods, data and outputs.
 nav: true
 nav_order: 2
 display_categories:
+  - name: Hybrid modelling & scientific machine learning
+    intro: Integrating process-based Earth system models with machine learning so that models learn from observations while staying physically consistent and interpretable.
   - name: Foundation models & computer vision
     intro: Adapting large pre-trained vision models to map environmental hazards from aerial imagery with little labelled data.
-  - name: Earth system & soil erosion modelling
-    intro: Process-based, data-driven and hybrid models of soil erosion and its climatic drivers across space and time.
+  - name: Process-based & data-driven erosion modelling
+    intro: Testing process-based soil erosion models across scales, coupling them with deep learning, and reconstructing their climatic drivers over long time spans.
   - name: Remote sensing & geospatial machine learning
     intro: UAV, satellite and field data combined with machine learning for soil, land and water resources.
 horizontal: false
