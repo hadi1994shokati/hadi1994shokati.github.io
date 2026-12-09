@@ -43,7 +43,8 @@
       "highlights": [
         "Develop differentiable hybrid models that combine process-based modelling with neural networks, symbolic regression and equation learning (EQL).",
         "Work with the SINDBAD modelling framework to improve the representation of terrestrial carbon and water dynamics, vegetation responses to environmental stress and ecosystem memory effects."
-      ]
+      ],
+      "period": "2026 – present"
     },
     {
       "name": "Department of Geosciences, University of Tübingen, Germany",
@@ -59,7 +60,8 @@
         "Reconstructed historical rainfall-erosivity maps, overcoming the lack of high-resolution precipitation records.",
         "Automated large-scale data pipelines, reducing data preparation time by 40%.",
         "Collaborated with computer-science researchers on advanced deep-learning models and advised MSc students on research design, data analysis and model development."
-      ]
+      ],
+      "period": "2023 – 2026"
     },
     {
       "name": "Department of Geosciences, University of Tübingen, Germany",
@@ -71,7 +73,8 @@
       "highlights": [
         "Implemented an ML pipeline with UAV hyperspectral data for soil moisture prediction, yielding 33% and 40% R² improvements over Landsat and Sentinel-2, respectively.",
         "Performed geospatial analysis using GIS, remote and proximal sensing techniques."
-      ]
+      ],
+      "period": "2023"
     },
     {
       "name": "Soil Conservation and Watershed Management Research Institute, Iran",
@@ -83,7 +86,8 @@
       "highlights": [
         "Collected and analysed UAV data for precision agriculture and watershed management.",
         "Integrated remote sensing and UAV data to identify submarine freshwater springs in the Persian Gulf."
-      ]
+      ],
+      "period": "2022"
     },
     {
       "name": "University of Tehran, Iran",
@@ -94,7 +98,8 @@
       "summary": "",
       "highlights": [
         "Fluid Mechanics; Design of Surface Irrigation Systems; Design of Drainage and Irrigation Networks; Surface Irrigation Hydraulics."
-      ]
+      ],
+      "period": "2020 – 2022"
     }
   ],
   "education": [
@@ -109,7 +114,8 @@
       "courses": [
         "Thesis: A unified framework for advancing soil erosion and flood assessment through deep learning and process-based modeling",
         "Defended 21 July 2026"
-      ]
+      ],
+      "period": "2023 – 2026"
     },
     {
       "institution": "Tarbiat Modares University, Iran",
@@ -118,7 +124,8 @@
       "studyType": "MSc",
       "startDate": "2017",
       "endDate": "2019",
-      "score": ""
+      "score": "",
+      "period": "2019"
     },
     {
       "institution": "University of Mohaghegh Ardabili, Iran",
@@ -127,7 +134,8 @@
       "studyType": "BSc",
       "startDate": "2017",
       "endDate": "2017",
-      "score": ""
+      "score": "",
+      "period": "2017"
     }
   ],
   "publications": [
@@ -323,7 +331,7 @@
     },
     {
       "language": "German",
-      "fluency": "Elementary (A2)",
+      "fluency": "Intermediate (B1)",
       "icon": ""
     }
   ],

@@ -1,33 +1,22 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Peer-reviewed journal articles and conference contributions, newest first.
 nav: true
-nav_order: 1
+nav_order: 2
 ---
 
-<style>
-  p {
-    text-align: justify;
-    text-justify: inter-word;
-  }
-</style>
+<!-- The lists are generated from _bibliography/papers.bib -->
 
-<!-- _pages/publications.md -->
-
-<p>For citation metrics, see my <a href="https://scholar.google.com/citations?user=thqzx8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Papers marked with a code button have open-source implementations on GitHub.</p>
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
+<p class="pub-intro">Citation metrics are on my <a href="https://scholar.google.com/citations?user=thqzx8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Entries with a <em>Code</em> button have an open-source implementation on GitHub.</p>
 
 <div class="publications">
 
-<h2>Journal Articles</h2>
+<h2 class="pub-group">Journal articles</h2>
 {% bibliography -q @article %}
 
-<h2>Conference Contributions</h2>
+<h2 class="pub-group">Conference contributions</h2>
 {% bibliography -q @inproceedings %}
 
 </div>

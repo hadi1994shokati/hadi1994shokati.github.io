@@ -1,18 +1,11 @@
 ---
 layout: cv
 permalink: /cv/
-title: cv
+title: CV
+description: A short version of my curriculum vitae. The PDF has the same content in a printable format.
 nav: true
 nav_order: 3
-cv_pdf: CV_Hadi_Shokati.pdf # you can also use external links here
-description: The PDF icon on the right downloads the full CV.
-toc:
-  sidebar: left
+cv_pdf: CV_Hadi_Shokati.pdf
 ---
 
-<style>
-  p {
-    text-align: justify;
-    text-justify: inter-word;
-  }
-</style>
+<!-- The content of this page comes from assets/json/resume.json -->

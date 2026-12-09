@@ -4,19 +4,19 @@ Source code for **[hadi1994shokati.github.io](https://hadi1994shokati.github.io/
 
 ## Where things live
 
-| What                        | File                                            |
-| --------------------------- | ----------------------------------------------- |
-| Homepage bio and profile    | `_pages/about.md`                               |
-| News items on the homepage  | `_news/*.md` (one file per item)                |
-| Publications                | `_bibliography/papers.bib`                      |
-| Publication thumbnails      | `assets/img/publication_preview/`               |
-| Projects                    | `_projects/*.md`                                |
-| CV page                     | `assets/json/resume.json`                       |
-| CV PDF                      | `assets/pdf/CV_Hadi_Shokati.pdf`                |
-| Social links                | `_data/socials.yml`                             |
-| GitHub repositories shown   | `_data/repositories.yml`                        |
-| Site settings               | `_config.yml`                                   |
-| Custom styles and colours   | `_sass/_custom.scss`, `_sass/_variables.scss`   |
+| What                              | File                                                      |
+| --------------------------------- | --------------------------------------------------------- |
+| Homepage text, interests, history | `_pages/about.md` (layout in `_layouts/about.liquid`)     |
+| News items                        | `_news/*.md` (one file per item)                          |
+| Publications                      | `_bibliography/papers.bib`                                |
+| Projects                          | `_projects/*.md` (layout in `_layouts/project.liquid`)    |
+| Project cover images              | `assets/img/projects/`                                    |
+| CV page                           | `assets/json/resume.json` (layout in `_layouts/cv.liquid`) |
+| CV PDF                            | `assets/pdf/CV_Hadi_Shokati.pdf`                          |
+| Social links                      | `_data/socials.yml`                                       |
+| Redirects from old addresses      | `_pages/redirects/`                                       |
+| Site settings                     | `_config.yml`                                             |
+| Design (colours, type, layout)    | `_sass/_custom.scss`, `_sass/_themes.scss`, `_sass/_variables.scss` |
 
 ### Adding a news item
 
@@ -30,14 +30,38 @@ inline: true
 related_posts: false
 ---
 
-:page_facing_up: New paper in **Journal Name**. [[Paper]](https://doi.org/...)
+New paper in **Journal Name**. [[Paper]](https://doi.org/...)
 ```
 
-The homepage shows the most recent items. Name files `YYYY-MM-...` so they sort chronologically.
+The homepage shows the three most recent items; the full list is at `/news/`. Name files `YYYY-MM-...` so they sort chronologically.
 
-### Featuring a paper on the homepage
+### Adding or editing a project
 
-Set `selected={true}` on the entry in `_bibliography/papers.bib`. Optional fields: `preview={image.png}`, `code={https://github.com/...}`, `pdf={file.pdf}`, `html={https://...}`.
+Each project is one Markdown file in `_projects/`. The front matter controls the card on the Projects page and the header of the project page:
+
+```yaml
+---
+layout: project
+title: Project title
+description: One or two sentences shown on the card and under the title.
+img: /assets/img/projects/cover.jpg # 16:10 cover image
+importance: 2 # position on the Projects page (1 comes first)
+featured: false # true gives the project the large card at the top
+status: Published
+period: 2023 – 2026
+topics: [Topic one, Topic two]
+facts:
+  - label: Methods
+    value: Short text, HTML links allowed
+related_publications: true # lists the papers cited at the end of the file
+---
+```
+
+To list papers under a project, end the file with `<div class="cite-keys">{% cite key1 key2 %}</div>`, using the keys from `papers.bib`.
+
+### Keeping the CV consistent
+
+The CV page is generated from `assets/json/resume.json`, and the download button serves `assets/pdf/CV_Hadi_Shokati.pdf`. When one changes, update the other.
 
 ## Local preview
 

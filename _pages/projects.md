@@ -1,76 +1,36 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
-description: Research at the intersection of machine learning, Earth system modelling, environmental science and geospatial analysis. Click a card for the question, methods, data and outputs.
+description: Research that connects machine learning with Earth system science, from hybrid models of the carbon and water cycles to foundation models for mapping environmental hazards.
 nav: true
-nav_order: 2
-display_categories:
-  - name: Hybrid modelling & scientific machine learning
-    intro: Integrating process-based Earth system models with machine learning so that models learn from observations while staying physically consistent and interpretable.
-  - name: Foundation models & computer vision
-    intro: Adapting large pre-trained vision models to map environmental hazards from aerial imagery with little labelled data.
-  - name: Process-based & data-driven erosion modelling
-    intro: Testing process-based soil erosion models across scales, coupling them with deep learning, and reconstructing their climatic drivers over long time spans.
-  - name: Remote sensing & geospatial machine learning
-    intro: UAV, satellite and field data combined with machine learning for soil, land and water resources.
-horizontal: false
+nav_order: 1
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  {% for category in page.display_categories %}
-  {% assign category_id = category.name | slugify %}
-  <a id="{{ category_id }}" href=".#{{ category_id }}">
-    <h2 class="category">{{ category.name }}</h2>
-  </a>
-  {% if category.intro %}
-  <p class="category-intro">{{ category.intro }}</p>
-  {% endif %}
-  {% assign categorized_projects = site.projects | where: "category", category.name %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
+<!-- Projects are the files in the _projects folder, ordered by their "importance" value. -->
+{% assign sorted_projects = site.projects | sort: 'importance' %}
+<div class="project-list">
+  {% for project in sorted_projects %}
+    <a class="project-card{% if project.featured %} project-card-featured{% endif %}" href="{{ project.url | relative_url }}">
+      <div class="project-cover">
+        <img src="{{ project.img | relative_url }}" alt="" width="1600" height="1000" {% unless project.featured %}loading="lazy"{% endunless %}>
+      </div>
+      <div class="project-info">
+        <p class="project-kicker">
+          {% if project.status %}<span class="status">{{ project.status }}</span>{% endif %}
+          {% if project.period %}<span>{{ project.period }}</span>{% endif %}
+        </p>
+        <h2 class="project-title">{{ project.title }}</h2>
+        <p class="project-desc">{{ project.description }}</p>
+        {% if project.topics %}
+          <ul class="tag-list">
+            {% for topic in project.topics %}
+              <li>{{ topic }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+        <span class="project-more">Read more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </a>
   {% endfor %}
-
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
 </div>

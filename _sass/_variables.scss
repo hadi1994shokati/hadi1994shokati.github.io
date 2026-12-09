@@ -19,7 +19,11 @@ $green-color-dark: #009f06 !default;
 $green-color-light: #ddffdd !default;
 $green-color-bright: #11d68b !default;
 $purple-color: #b509ac !default;
-$ocean-color: #0b6e99 !default; // site accent color (light mode)
+$ocean-color: #0f6b66 !default; // site accent color (light mode): deep teal
+$accent-color-bright: #5cc9bd !default; // site accent color (dark mode)
+$ink-color: #17212b !default; // body text (light mode)
+$ink-color-light: #5a6872 !default; // secondary text (light mode)
+$paper-color-dark: #0f1619 !default; // page background (dark mode)
 $light-purple-color: color.adjust($purple-color, $lightness: 25%);
 $pink-color: #f92080 !default;
 $pink-color-light: #ffdddd !default;

@@ -1,0 +1,58 @@
+---
+layout: default
+---
+<article class="project-page">
+  <p class="back-link">
+    <a href="{{ '/projects/' | relative_url }}"><i class="fa-solid fa-arrow-left"></i> All projects</a>
+  </p>
+
+  <header class="project-header">
+    <p class="project-kicker">
+      {% if page.status %}<span class="status">{{ page.status }}</span>{% endif %}
+      {% if page.period %}<span>{{ page.period }}</span>{% endif %}
+    </p>
+    <h1 class="project-page-title">{{ page.title }}</h1>
+  </header>
+
+  <div class="project-intro">
+    <div class="project-intro-text">
+      <p class="project-lede">{{ page.description }}</p>
+      {% if page.topics %}
+        <ul class="tag-list">
+          {% for topic in page.topics %}
+            <li>{{ topic }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+    {% if page.img %}
+      <div class="project-intro-cover">
+        <img src="{{ page.img | relative_url }}" alt="" width="1600" height="1000">
+      </div>
+    {% endif %}
+  </div>
+
+  {% if page.facts %}
+    <dl class="project-facts">
+      {% for fact in page.facts %}
+        <div>
+          <dt>{{ fact.label }}</dt>
+          <dd>{{ fact.value }}</dd>
+        </div>
+      {% endfor %}
+    </dl>
+  {% endif %}
+
+  <div class="project-body prose">
+    {{ content }}
+  </div>
+
+  {% if page.related_publications %}
+    <section class="project-refs">
+      <h2>Publications from this project</h2>
+      <div class="publications">
+        {% bibliography --cited_in_order %}
+      </div>
+    </section>
+  {% endif %}
+</article>
