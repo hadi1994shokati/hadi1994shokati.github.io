@@ -11,21 +11,21 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "Projects",
-          description: "Research that connects machine learning with Earth system science, from hybrid models of the carbon and water cycles to foundation models for mapping environmental hazards.",
+          description: "Research at the interface of machine learning and Earth system science, with the current postdoctoral project first.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
         },{id: "nav-publications",
           title: "Publications",
-          description: "Peer-reviewed journal articles and conference contributions, newest first.",
+          description: "Journal articles and conference contributions, newest first.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "A short version of my curriculum vitae. The PDF has the same content in a printable format.",
+          description: "Academic positions, education, skills and activities.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -81,8 +81,13 @@ ninja.data = [{
           description: "Integrating process-based Earth system models with machine learning, so that models of the terrestrial carbon and water cycles can learn from observations while staying physically consistent and interpretable.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/hybrid-modelling/";
-            },},{id: "projects-soil-erosion-modelling-across-scales",
-          title: 'Soil Erosion Modelling Across Scales',
+            },},{id: "projects-machine-learning-for-rainfall-erosivity-modelling",
+          title: 'Machine Learning for Rainfall Erosivity Modelling',
+          description: "A deep-learning framework that reconstructs annual rainfall erosivity for Germany back to 1930, a period for which high-resolution precipitation records do not exist.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rainfall-erosivity/";
+            },},{id: "projects-process-based-soil-erosion-modelling-across-scales",
+          title: 'Process-Based Soil Erosion Modelling Across Scales',
           description: "Testing how far a process-based erosion model can be trusted, from small monitored watersheds to whole catchments, and adding deep learning where the process model falls short.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/soil-erosion/";
