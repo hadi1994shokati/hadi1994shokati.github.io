@@ -20,5 +20,3 @@ nav_order: 2
 {% bibliography -q @inproceedings %}
 
 </div>
-
-<p class="pub-note">The preview images are details of figures from the respective open-access articles, which are published under a CC BY 4.0 licence.</p>

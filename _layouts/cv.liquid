@@ -29,16 +29,6 @@ layout: default
                   <div class="cv-entry">
                     <h3 class="cv-role">{{ job.position }}</h3>
                     <p class="cv-org">{{ job.name }}</p>
-                    {% if job.summary and job.summary != '' %}
-                      <p class="cv-note">{{ job.summary }}</p>
-                    {% endif %}
-                    {% if job.highlights.size > 0 %}
-                      <ul>
-                        {% for item in job.highlights %}
-                          <li>{{ item }}</li>
-                        {% endfor %}
-                      </ul>
-                    {% endif %}
                   </div>
                 </li>
               {% endfor %}
@@ -118,8 +108,7 @@ layout: default
               {% for item in cv.teaching %}
                 <li>
                   <strong>{{ item.role }}</strong>
-                  <span class="cv-sub">{{ item.institution }}, {{ item.period }}</span>
-                  {{ item.details }}
+                  <span class="cv-sub">{{ item.institution }}, <span class="text-nowrap">{{ item.period }}</span></span>
                 </li>
               {% endfor %}
             </ul>

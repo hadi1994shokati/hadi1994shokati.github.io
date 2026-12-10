@@ -9,7 +9,6 @@ Source code for **[hadi1994shokati.github.io](https://hadi1994shokati.github.io/
 | Homepage text, address, interests | `_pages/about.md` (layout in `_layouts/about.liquid`)     |
 | News items                        | `_news/*.md` (one file per item)                          |
 | Publications                      | `_bibliography/papers.bib`                                |
-| Publication preview images        | `assets/img/publication_preview/`                         |
 | Projects                          | `_projects/*.md` (layout in `_layouts/project.liquid`)    |
 | Project cover images              | `assets/img/projects/`                                    |
 | CV page                           | `assets/json/resume.json` (layout in `_layouts/cv.liquid`) |
@@ -63,7 +62,6 @@ To list papers under a project, end the file with `<div class="cite-keys">{% cit
 Entries come from `_bibliography/papers.bib`. Useful fields:
 
 - `abbr={SOIL}`: the venue label shown next to the entry (filled for journal articles, outlined for conference contributions).
-- `preview={file.jpg}`: an optional preview image from `assets/img/publication_preview/` (3:2, about 600 x 400 px). Use a figure from the paper itself and check that its licence allows reuse.
 - `selected={true}`: also lists the paper under "Selected publications" on the homepage.
 
 ### Keeping the CV consistent

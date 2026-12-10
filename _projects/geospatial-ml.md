@@ -30,7 +30,7 @@ Alongside my main projects I have worked with colleagues at several institutions
 
 <div class="study-list">
   <div class="study">
-    <img src="{{ '/assets/img/publication_preview/remote-sensing-2024-wheat.jpg' | relative_url }}" alt="Map of land suitability scores for wheat" width="600" height="400" loading="lazy">
+    <img src="{{ '/assets/img/projects/studies/remote-sensing-2024-wheat.jpg' | relative_url }}" alt="Map of land suitability scores for wheat" width="600" height="400" loading="lazy">
     <div>
       <h3>Where wheat grows best</h3>
       <p class="study-venue">Remote Sensing, 2024</p>
@@ -38,7 +38,7 @@ Alongside my main projects I have worked with colleagues at several institutions
     </div>
   </div>
   <div class="study">
-    <img src="{{ '/assets/img/publication_preview/land-2024.jpg' | relative_url }}" alt="Map of predicted soil bulk density" width="600" height="400" loading="lazy">
+    <img src="{{ '/assets/img/projects/studies/land-2024.jpg' | relative_url }}" alt="Map of predicted soil bulk density" width="600" height="400" loading="lazy">
     <div>
       <h3>Scale in digital soil mapping</h3>
       <p class="study-venue">Land, 2024</p>
@@ -46,7 +46,7 @@ Alongside my main projects I have worked with colleagues at several institutions
     </div>
   </div>
   <div class="study">
-    <img src="{{ '/assets/img/publication_preview/catena-2026.jpg' | relative_url }}" alt="Maps of soil C:N and C:P ratios in Germany" width="600" height="400" loading="lazy">
+    <img src="{{ '/assets/img/projects/studies/catena-2026.jpg' | relative_url }}" alt="Maps of soil C:N and C:P ratios in Germany" width="600" height="400" loading="lazy">
     <div>
       <h3>Soil stoichiometry in Germany</h3>
       <p class="study-venue">CATENA, 2026</p>
@@ -54,7 +54,7 @@ Alongside my main projects I have worked with colleagues at several institutions
     </div>
   </div>
   <div class="study">
-    <img src="{{ '/assets/img/publication_preview/remote-sensing-2024-fire.jpg' | relative_url }}" alt="Maps of forest fire probability in Germany" width="600" height="400" loading="lazy">
+    <img src="{{ '/assets/img/projects/studies/remote-sensing-2024-fire.jpg' | relative_url }}" alt="Maps of forest fire probability in Germany" width="600" height="400" loading="lazy">
     <div>
       <h3>Forest fire susceptibility</h3>
       <p class="study-venue">Remote Sensing, 2024</p>

@@ -236,12 +236,6 @@ footer.sticky-bottom {
   color: var(--global-text-color-light);
 }
 
-.pub-note {
-  margin-top: 2rem;
-  font-size: $small-text;
-  color: var(--global-text-color-light);
-}
-
 .publications {
   margin-top: 0;
 
@@ -267,7 +261,7 @@ footer.sticky-bottom {
   ol.bibliography li {
     margin-bottom: 1.15rem;
 
-    // Venue label and preview image
+    // Venue label
     .abbr {
       margin-bottom: 0.25rem;
 
@@ -280,27 +274,11 @@ footer.sticky-bottom {
         font-weight: 500;
         letter-spacing: 0.02em;
         line-height: 1.25;
-        white-space: normal;
+        white-space: nowrap;
         text-align: left;
         border: 1px solid var(--global-theme-color);
         border-radius: $thumb-radius !important;
         box-shadow: none;
-      }
-
-      figure {
-        margin: 0.4rem 0 0;
-      }
-
-      .preview {
-        display: block;
-        width: 100%;
-        height: auto;
-        aspect-ratio: 3 / 2;
-        object-fit: cover;
-        background-color: #fff;
-        border: 1px solid var(--global-divider-color);
-        border-radius: $thumb-radius !important;
-        box-shadow: none !important;
       }
     }
 
@@ -374,8 +352,9 @@ footer.sticky-bottom {
     flex-wrap: nowrap;
 
     > .abbr {
-      flex: 0 0 170px;
-      max-width: 170px;
+      flex: 0 0 132px;
+      max-width: 132px;
+      padding-top: 0.15rem;
     }
 
     > div[id] {
@@ -391,10 +370,6 @@ footer.sticky-bottom {
     .abbr {
       flex: 0 0 100%;
       max-width: 100%;
-
-      figure {
-        display: none;
-      }
     }
   }
 }
@@ -475,11 +450,6 @@ footer.sticky-bottom {
 
   .post-description {
     margin-top: 0.6rem;
-  }
-
-  // The figures are already on the page, so the publication list stays compact here.
-  .publications .abbr figure {
-    display: none;
   }
 }
 
@@ -844,16 +814,6 @@ footer.sticky-bottom {
   .cv-note {
     margin: 0.4rem 0 0;
     font-size: 0.9rem;
-  }
-
-  ul {
-    margin: 0.4rem 0 0;
-    padding-left: 1.05rem;
-    font-size: 0.9rem;
-
-    li {
-      margin-bottom: 0.2rem;
-    }
   }
 }
 

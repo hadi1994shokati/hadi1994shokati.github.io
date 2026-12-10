@@ -39,11 +39,8 @@
       "url": "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/distributed-intelligence/",
       "startDate": "2026-08",
       "endDate": "",
-      "summary": "EU Horizon Europe project AI4PEX: integrating process-based Earth system models with machine learning.",
-      "highlights": [
-        "Develop differentiable hybrid models that combine process-based modelling with neural networks, symbolic regression and equation learning (EQL).",
-        "Work with the SINDBAD modelling framework to improve the representation of terrestrial carbon and water dynamics, vegetation responses to environmental stress and ecosystem memory effects."
-      ],
+      "summary": "",
+      "highlights": [],
       "period": "2026 – present"
     },
     {
@@ -53,14 +50,7 @@
       "startDate": "2023-08",
       "endDate": "2026-07",
       "summary": "",
-      "highlights": [
-        "Implemented a transfer-learning segmentation pipeline for flood and erosion detection, reducing labelled-data requirements by 80% and increasing event detection precision by up to 55%.",
-        "Developed hybrid models for soil erosion prediction, addressing the scarcity of validation data in soil erosion studies.",
-        "Forecast future soil erosion susceptibility across space and time.",
-        "Reconstructed historical rainfall-erosivity maps, overcoming the lack of high-resolution precipitation records.",
-        "Automated large-scale data pipelines, reducing data preparation time by 40%.",
-        "Collaborated with computer-science researchers on advanced deep-learning models."
-      ],
+      "highlights": [],
       "period": "2023 – 2026"
     },
     {
@@ -70,10 +60,7 @@
       "startDate": "2023",
       "endDate": "2023",
       "summary": "",
-      "highlights": [
-        "Implemented an ML pipeline with UAV hyperspectral data for soil moisture prediction, yielding 33% and 40% R² improvements over Landsat and Sentinel-2, respectively.",
-        "Performed geospatial analysis using GIS, remote and proximal sensing techniques."
-      ],
+      "highlights": [],
       "period": "2023"
     },
     {
@@ -83,10 +70,7 @@
       "startDate": "2022",
       "endDate": "2022",
       "summary": "",
-      "highlights": [
-        "Collected and analysed UAV data for precision agriculture and watershed management.",
-        "Integrated remote sensing and UAV data to identify submarine freshwater springs in the Persian Gulf."
-      ],
+      "highlights": [],
       "period": "2022"
     }
   ],
@@ -128,16 +112,14 @@
   ],
   "teaching": [
     {
-      "role": "MSc student advising",
+      "role": "MSc student supervising",
       "institution": "University of Tübingen, Germany",
-      "period": "2023 – 2026",
-      "details": "Research design, data analysis and model development."
+      "period": "2023 – ongoing"
     },
     {
       "role": "Teaching Assistant",
       "institution": "University of Tehran, Iran",
-      "period": "2020 – 2022",
-      "details": "Fluid Mechanics; Design of Surface Irrigation Systems; Design of Drainage and Irrigation Networks; Surface Irrigation Hydraulics."
+      "period": "2020 – 2022"
     }
   ],
   "publications": [
@@ -268,9 +250,7 @@
       "icon": "fa-solid fa-code",
       "keywords": [
         "Python (professional)",
-        "MATLAB (intermediate)",
-        "R (beginner)",
-        "JavaScript (beginner)"
+        "Julia (intermediate)"
       ]
     },
     {
